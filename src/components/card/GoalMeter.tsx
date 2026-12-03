@@ -1,7 +1,8 @@
 import { copy, goal } from "@config/survey";
 
 /** "Get us to 500": one aggregate count and a 4px bar. Red fill = progress, same as everywhere else. */
-export function GoalMeter({ count, compact = false }: { count: number; compact?: boolean }) {
+export function GoalMeter({ count: real, compact = false }: { count: number; compact?: boolean }) {
+  const count = real + goal.headStart;
   const pct = Math.min(100, Math.round((count / goal.target) * 100));
   const reached = count >= goal.target;
   return (

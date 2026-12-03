@@ -22,7 +22,11 @@ export const dates = {
  * The referral goal. Yes, 500 — the joke this whole thing started from.
  * When this many frosh have finished the survey, the class distribution is released.
  */
-export const goal = { target: 500 } as const;
+export const goal = {
+  target: 500,
+  /** Added to the public "Get us to 500" count only. /admin always shows the real numbers. */
+  headStart: 32,
+} as const;
 
 export const site = {
   name: "Frosh Fall Wrapped",
