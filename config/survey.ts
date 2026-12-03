@@ -29,7 +29,7 @@ export const site = {
   /** Set NEXT_PUBLIC_SITE_URL in the environment, e.g. https://fallquarterwrapped.com */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   description:
-    "A short, opt-in survey of how Stanford's Class of 2030 actually spent fall quarter. Get your card tonight; the full Wrapped arrives over break.",
+    "A short, opt-in survey of how Stanford's Class of 2030 actually spent fall quarter. The full Wrapped, with how the whole class answered, drops over break.",
 };
 
 /* ------------------------------------------------------------------ types */
@@ -344,7 +344,7 @@ export const copy = {
     lines: [
       "Every campus sorts itself. We joked about it as the 500s.",
       "It's real, it's arbitrary, and it decides who you meet unless you notice it. This makes it visible so we can step outside it.",
-      "A few minutes on how you actually spent your first quarter. The full Wrapped drops over break.",
+      "A few minutes on how you actually spent your first quarter. The full Wrapped, with how the whole class answered, drops over break.",
     ],
     start: "Start",
     resume: "Pick up where you left off",
