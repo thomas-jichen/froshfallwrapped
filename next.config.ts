@@ -34,6 +34,17 @@ const nextConfig: NextConfig = {
     // Answers are a few KB; anything bigger is not ours.
     serverActions: { bodySizeLimit: "64kb" },
   },
+  // One canonical host: Google sign-in only allows https://froshfallwrapped.com/auth/callback.
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.froshfallwrapped.com" }],
+        destination: "https://froshfallwrapped.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
