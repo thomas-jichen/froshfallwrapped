@@ -1,6 +1,9 @@
 import { copy } from "@config/survey";
 import type { CardModel } from "@/lib/card";
 
+/** Joins items with " · ", keeping each item on one line so wraps fall only between items. */
+const joinLine = (items: string[]) => items.map((s) => s.replace(/ /g, "\u00a0")).join(" · ");
+
 /**
  * The 1080×1920 card. Satori-safe: flexbox only, inline styles, every multi-child div
  * is display:flex. Rendered live on /card (scaled) and as the PNG in /api/card.
@@ -92,21 +95,21 @@ export function CardLayout({
         {model.neverBeen.length ? (
           <div style={{ display: "flex", flexDirection: "column", marginTop: px(24) }}>
             <div style={{ display: "flex", ...caption }}>{copy.card.neverBeen}</div>
-            <div style={{ display: "flex", ...title, marginTop: px(2) }}>{model.neverBeen.join(" · ")}</div>
+            <div style={{ display: "flex", ...title, marginTop: px(2) }}>{joinLine(model.neverBeen)}</div>
           </div>
         ) : null}
 
         {model.numbers.length ? (
           <div style={{ display: "flex", flexDirection: "column", marginTop: px(16) }}>
             <div style={{ display: "flex", ...caption }}>{copy.card.numbers}</div>
-            <div style={{ display: "flex", ...title, fontWeight: 700, marginTop: px(2) }}>{model.numbers.join(" · ")}</div>
+            <div style={{ display: "flex", ...title, fontWeight: 700, marginTop: px(2) }}>{joinLine(model.numbers)}</div>
           </div>
         ) : null}
 
         {model.social.length ? (
           <div style={{ display: "flex", flexDirection: "column", marginTop: px(16) }}>
             <div style={{ display: "flex", ...caption }}>{copy.card.social}</div>
-            <div style={{ display: "flex", ...title, fontWeight: 700, marginTop: px(2) }}>{model.social.join(" · ")}</div>
+            <div style={{ display: "flex", ...title, fontWeight: 700, marginTop: px(2) }}>{joinLine(model.social)}</div>
           </div>
         ) : null}
 

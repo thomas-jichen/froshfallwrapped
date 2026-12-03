@@ -246,6 +246,30 @@ export function CardView({
             <ScaledCard model={model} shapesSrc={shapesSrc} />
           </div>
 
+          {extras.friends || extras.situationships ? (
+            <fieldset className="mt-6">
+              <legend className="text-micro text-fg-2 uppercase">{copy.card.addTitle}</legend>
+              <div className="mt-2">
+                {extras.friends ? (
+                  <ToggleRow
+                    on={show.friends}
+                    onChange={(on) => toggle("friends", on)}
+                    label={copy.card.addFriends}
+                    help={copy.card.addFriendsHelp}
+                  />
+                ) : null}
+                {extras.situationships ? (
+                  <ToggleRow
+                    on={show.situationships}
+                    onChange={(on) => toggle("situationships", on)}
+                    label={copy.card.addSituationships}
+                    help={copy.card.addSituationshipsHelp}
+                  />
+                ) : null}
+              </div>
+            </fieldset>
+          ) : null}
+
           <div className="mt-6 flex items-center gap-2">
             <Button className="flex-1" onClick={shareCard} loading={imageBusy} disabled={image.status === "error"}>
               <Icon name="share" size={20} />
@@ -275,30 +299,6 @@ export function CardView({
                 {copy.card.retry}
               </button>
             </p>
-          ) : null}
-
-          {extras.friends || extras.situationships ? (
-            <fieldset className="mt-8">
-              <legend className="text-micro text-fg-2 uppercase">{copy.card.addTitle}</legend>
-              <div className="mt-2">
-                {extras.friends ? (
-                  <ToggleRow
-                    on={show.friends}
-                    onChange={(on) => toggle("friends", on)}
-                    label={copy.card.addFriends}
-                    help={copy.card.addFriendsHelp}
-                  />
-                ) : null}
-                {extras.situationships ? (
-                  <ToggleRow
-                    on={show.situationships}
-                    onChange={(on) => toggle("situationships", on)}
-                    label={copy.card.addSituationships}
-                    help={copy.card.addSituationshipsHelp}
-                  />
-                ) : null}
-              </div>
-            </fieldset>
           ) : null}
         </div>
 

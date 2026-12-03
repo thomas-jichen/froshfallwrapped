@@ -99,5 +99,5 @@ Usage rules:
   - Up to 6 rows, three across, in survey order: friend group formed, met them through, traditions, frats, dorm, dining halls.
   - "Never been" (2 dining halls, seeded per person), then the numbers line.
   - Optional "Friends" line (friend numbers, situationships), shown only when the person turns it on under the card. Both are off by default, and the line takes the place of "Never been".
-  - Footer: "Full Wrapped over break" and the site host.
+  - Footer: "Full Wrapped soon" and the site host.
 - **Rules:** only your own answers. No comparisons with anyone. Sensitive questions only reach the card through the person's own toggle, never through config.

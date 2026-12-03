@@ -161,6 +161,8 @@ export function SurveyFlow({
           flip={sectionMeta.flip}
           seed={section}
           level={level}
+          // The opt-in headline sits top-left, so it keeps only the bottom shape, at full strength.
+          only={q.type === "optin" ? "bottom" : undefined}
           // Lists fill the screen, so their shapes recede; sliders and statements get full strength.
           className={q.type === "slider" || q.type === "optin" ? "opacity-90" : "opacity-30"}
         />

@@ -106,7 +106,7 @@ export function buildCard(answers: Answers, seed: string, show: CardShow = SHOW_
       title: cq.cardTitle,
       value:
         cq.cardValue === "list"
-          ? listed.slice(0, 2).join(", ") + (listed.length > 2 ? ` +${listed.length - 2}` : "")
+          ? listed.slice(0, 2).join(", ") + (listed.length > 2 ? `\u00a0+${listed.length - 2}` : "")
           : cq.cardOfTotal
             ? `${tried.length} of ${all.length}`
             : String(count),
