@@ -31,7 +31,7 @@ Self-hosted (`src/fonts`, OFL). The same files feed the PNG card.
 | `display` | 80 / 0.95 | 800 | −0.04em | Slider number, card hero |
 | `display-sm` | 56 / 1.0 | 800 | −0.035em | Landing title, long slider labels |
 | `h1` | 32 / 1.1 | 800 | −0.03em | One per screen |
-| `h2` | 24 / 1.15 | 800 | −0.02em | Sheets, About, admin sections |
+| `h2` | 24 / 1.15 | 800 | −0.02em | Sheets, admin sections |
 | `title` | 17 / 1.3 | 700 | 0 | Rows, buttons |
 | `body` | 15 / 1.45 | 400 | 0 | Supporting lines |
 | `caption` | 13 / 1.4 | 500 | 0 | Counters, notes (`fg-2`) |
@@ -65,13 +65,13 @@ Numbers use `.tabular`.
 
 Stepped, stacked slices with the shape gradient, generated from a seed (`src/lib/shapes.ts`). Each section gets its own variant so screens don't blend together.
 
-| Section | Variant |
+| Section (in survey order) | Variant |
 |---|---|
-| Dorm | arch |
+| Friends | rise; its steps climb with the bucket you pick |
+| Going out | arch |
 | Food | diagonal |
-| Places | corner |
-| Classes | arch, flipped |
-| Numbers | rise; its steps climb with the bucket you pick |
+| Dorm | corner |
+| Campus | arch, flipped |
 | Optional | corner, flipped |
 
 Usage rules:

@@ -52,7 +52,7 @@ Editing a label in `options.json` needs no code change. Once the survey is live,
 1. Create a project.
 2. **Google Auth Platform → Branding.**
    - Set the app name. The support email must be your own Google account or a Google Group you manage; it's only shown on Google's consent screen, not on the site.
-   - Use `https://<domain>/about` as the home page and privacy link.
+   - Optional: `https://<domain>` as the home page link.
    - Authorized domains: `<domain>` and `<project-ref>.supabase.co`.
    - No logo, since uploading one triggers verification.
 3. **Audience:** choose External, then **Publish app**. Basic scopes need no review.

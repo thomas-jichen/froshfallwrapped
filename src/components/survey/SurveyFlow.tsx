@@ -7,11 +7,10 @@ import {
   copy,
   questions,
   sections,
-  type ChecklistQuestion as CQ,
   type Question,
 } from "@config/survey";
-import { optionsFor } from "@/lib/options";
 import { isChecklistAnswer, type AnswerValue, type Answers, type ChecklistAnswer } from "@/lib/answers";
+import { optionsFor } from "@/lib/options";
 import { saveAnswer, saveMatch, submitSurvey, type ActionResult } from "@/app/survey/actions";
 import { StoryFrame } from "@/components/StoryFrame";
 import { StepShapes } from "@/components/StepShapes";
@@ -29,17 +28,6 @@ const SAVE_ERRORS: Record<string, string> = {
   invalid: "That answer couldn't be saved. Try again.",
   failed: "Not saved. Check your connection and try again.",
 };
-
-/** Pre-check your own dorm in the lounges list the first time you reach it. */
-function withPrefill(answers: Answers, index: number): Answers {
-  const q = questions[index];
-  if (q?.type !== "checklist") return answers;
-  const cq = q as CQ;
-  if (!cq.prefillFrom || cq.id in answers) return answers;
-  const source = answers[cq.prefillFrom];
-  if (typeof source !== "string" || !optionsFor(cq.optionsKey).some((o) => o.id === source)) return answers;
-  return { ...answers, [cq.id]: { tried: [source], favorites: [], other: null } };
-}
 
 function sectionPosition(index: number) {
   const q = questions[index];
@@ -61,7 +49,7 @@ export function SurveyFlow({
 }) {
   const router = useRouter();
   const [index, setIndex] = useState(initialIndex);
-  const [answers, setAnswers] = useState<Answers>(() => withPrefill(initialAnswers, initialIndex));
+  const [answers, setAnswers] = useState<Answers>(initialAnswers);
   const [match, setMatch] = useState(initialMatch);
   const [error, setError] = useState<string | null>(null);
   const [finishing, setFinishing] = useState(false);
@@ -103,7 +91,6 @@ export function SurveyFlow({
   function go(next: number) {
     if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
     const i = Math.max(0, Math.min(questions.length - 1, next));
-    setAnswers((a) => withPrefill(a, i));
     setIndex(i);
   }
 

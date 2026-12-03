@@ -14,7 +14,7 @@ export type CardRow = { title: string; value: string; detail?: string };
 
 /** The card fits 8 rows. When more categories have answers, keep these first. */
 const MAX_ROWS = 8;
-const ROW_PRIORITY = ["dorm", "diningHalls", "studySpots", "departments", "cafes", "lateNight", "restaurants", "gyms", "greekRow", "lounges"];
+const ROW_PRIORITY = ["dorm", "diningHalls", "studySpots", "departments", "cafes", "lateNight", "restaurants", "greekRow"];
 
 export type CardModel = {
   eyebrow: string;
@@ -56,7 +56,7 @@ export function buildCard(answers: Answers, seed: string): CardModel {
 
     const tried = a.tried.filter((id) => all.some((o) => o.id === id));
     const count = tried.length + (a.other ? 1 : 0);
-    if (cq.section !== "classes") hero += count;
+    if (cq.id !== "departments") hero += count;
 
     const fav = findOption(cq.optionsKey, a.favorites[0]);
     if (count > 0) rows.push({

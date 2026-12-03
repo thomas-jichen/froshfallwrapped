@@ -34,14 +34,9 @@ export default async function Landing() {
         </div>
       </div>
       <footer className="safe-bottom px-4">
-        <div className="flex items-center gap-2">
-          <ButtonLink href={action.href} className="flex-1">
-            {action.label}
-          </ButtonLink>
-          <ButtonLink href="/about" variant="secondary">
-            {c.about}
-          </ButtonLink>
-        </div>
+        <ButtonLink href={action.href} className="w-full">
+          {action.label}
+        </ButtonLink>
       </footer>
     </StoryFrame>
   );

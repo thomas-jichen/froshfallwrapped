@@ -16,13 +16,10 @@ const SAMPLE: Answers = {
   cafes: { tried: ["coupa-green-library", "coho-tresidder", "starbucks-tresidder"], favorites: ["coho-tresidder"] },
   restaurants: { tried: ["kikka-sushi", "kali", "blend", "the-axe-and-palm"], favorites: ["kali"] },
   studySpots: { tried: ["green-library", "lathrop-library", "huang-engineering-center", "dorm-room"], favorites: ["green-library"] },
-  gyms: { tried: ["aoerc", "the-dish"], favorites: ["the-dish"] },
-  lounges: { tried: ["branner", "toyon"], favorites: [] },
   greekRow: { tried: [], favorites: [] },
   departments: { tried: ["cs", "math", "pwr"], favorites: ["cs"] },
   lateNights: "6-15",
   sfTrips: "1",
-  paTrips: "6-10",
 };
 
 const noop = () => () => {};
