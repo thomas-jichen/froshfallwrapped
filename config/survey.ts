@@ -342,8 +342,8 @@ export const copy = {
   landing: {
     title: "Frosh Fall Wrapped",
     lines: [
-      "Every campus sorts itself. We joked about it as the 500s.",
-      "It's real, it's arbitrary, and it decides who you meet unless you notice it. This makes it visible so we can step outside it.",
+      "The Stanford 500s was dumb, but people do tend to naturally stay in groups.",
+      "Who hangs out with who, who gets brought where — it's arbitrary, and it picks your friends for you if you let it. Frosh Fall Wrapped is about seeing it so we can get out of it.",
       "A few minutes on how you actually spent your first quarter. The full Wrapped, with how the whole class answered, drops over break.",
     ],
     start: "Start",
