@@ -342,8 +342,8 @@ export const copy = {
   landing: {
     title: "Frosh Fall Wrapped",
     lines: [
-      "The Stanford 500s was dumb, but people do tend to naturally stay in groups.",
-      "Who hangs out with who, who gets brought where — it's arbitrary, and it picks your friends for you if you let it. Frosh Fall Wrapped is about seeing it so we can get out of it.",
+      "The Stanford 500s was dumb, but it’s natural to get comfortable staying in groups and miss out on new meaningful relationships.",
+      "Frosh Fall Wrapped is about seeing it so we can get out of it.",
       "A few minutes on how you actually spent your first quarter. The full Wrapped, with how the whole class answered, drops over break.",
     ],
     start: "Start",
