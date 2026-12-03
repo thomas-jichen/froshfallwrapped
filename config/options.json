@@ -1,0 +1,1221 @@
+{
+  "dorms": [
+    {
+      "id": "branner",
+      "label": "Branner",
+      "cardLabel": "Branner",
+      "group": "Branner Hall"
+    },
+    {
+      "id": "crothers",
+      "label": "Crothers",
+      "cardLabel": "Crothers",
+      "group": "Crothers Hall"
+    },
+    {
+      "id": "alondra",
+      "label": "Alondra",
+      "cardLabel": "Alondra",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "mirlo",
+      "label": "Mirlo",
+      "cardLabel": "Mirlo",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "castano",
+      "label": "Castaño",
+      "cardLabel": "Castaño",
+      "group": "Gerhard Casper Quad"
+    },
+    {
+      "id": "lantana",
+      "label": "Lantana",
+      "cardLabel": "Lantana",
+      "group": "Gerhard Casper Quad"
+    },
+    {
+      "id": "robinson",
+      "label": "Robinson",
+      "cardLabel": "Robinson",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "schiff",
+      "label": "Schiff",
+      "cardLabel": "Schiff",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "west-lagunita",
+      "label": "West Lagunita (Eucalipto & Granada)",
+      "cardLabel": "West Lag",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "donner",
+      "label": "Donner",
+      "cardLabel": "Donner",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "larkin",
+      "label": "Larkin",
+      "cardLabel": "Larkin",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "arroyo",
+      "label": "Arroyo",
+      "cardLabel": "Arroyo",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "cedro",
+      "label": "Cedro",
+      "cardLabel": "Cedro",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "rinconada",
+      "label": "Rinconada",
+      "cardLabel": "Rinconada",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "soto",
+      "label": "Soto",
+      "cardLabel": "Soto",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "cardenal",
+      "label": "Cardenal",
+      "cardLabel": "Cardenal",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "potter",
+      "label": "Potter",
+      "cardLabel": "Potter",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "ujamaa",
+      "label": "Ujamaa",
+      "cardLabel": "Ujamaa",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "burbank",
+      "label": "Burbank",
+      "cardLabel": "Burbank",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "casa-zapata",
+      "label": "Casa Zapata",
+      "cardLabel": "Casa Zapata",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "sally-ride",
+      "label": "Sally Ride",
+      "cardLabel": "Sally Ride",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "junipero",
+      "label": "Junipero",
+      "cardLabel": "Junipero",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "okada",
+      "label": "Okada",
+      "cardLabel": "Okada",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "otero",
+      "label": "Otero",
+      "cardLabel": "Otero",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "muwekma-tah-ruk",
+      "label": "Muwekma-Tah-Ruk",
+      "cardLabel": "Muwekma-Tah-Ruk",
+      "group": "The Row"
+    }
+  ],
+  "diningHalls": [
+    {
+      "id": "arrillaga",
+      "label": "Arrillaga",
+      "cardLabel": "Arrillaga"
+    },
+    {
+      "id": "branner",
+      "label": "Branner",
+      "cardLabel": "Branner"
+    },
+    {
+      "id": "florence-moore",
+      "label": "FloMo",
+      "cardLabel": "FloMo"
+    },
+    {
+      "id": "gerhard-casper",
+      "label": "Gerhard Casper",
+      "cardLabel": "Casper"
+    },
+    {
+      "id": "lakeside",
+      "label": "Lakeside",
+      "cardLabel": "Lakeside"
+    },
+    {
+      "id": "ricker",
+      "label": "Ricker",
+      "cardLabel": "Ricker"
+    },
+    {
+      "id": "stern",
+      "label": "Stern",
+      "cardLabel": "Stern"
+    },
+    {
+      "id": "wilbur",
+      "label": "Wilbur",
+      "cardLabel": "Wilbur"
+    }
+  ],
+  "lateNight": [
+    {
+      "id": "arrillaga-nights",
+      "label": "Arrillaga Nights",
+      "cardLabel": "Arrillaga Nights"
+    },
+    {
+      "id": "late-night-lakeside",
+      "label": "Late Night at Lakeside",
+      "cardLabel": "Lakeside Late"
+    },
+    {
+      "id": "the-axe-and-palm",
+      "label": "TAP (The Axe & Palm)",
+      "cardLabel": "TAP"
+    },
+    {
+      "id": "on-call-cafe",
+      "label": "On Call Café",
+      "cardLabel": "On Call Café"
+    }
+  ],
+  "cafes": [
+    {
+      "id": "coupa-green-library",
+      "label": "Coupa (Green Library)",
+      "cardLabel": "Coupa Green Lib"
+    },
+    {
+      "id": "coupa-y2e2",
+      "label": "Coupa (Y2E2)",
+      "cardLabel": "Coupa Y2E2"
+    },
+    {
+      "id": "coupa-huang",
+      "label": "Coupa (Huang)",
+      "cardLabel": "Coupa Huang"
+    },
+    {
+      "id": "coupa-gsb-ta-cafe",
+      "label": "TA Café by Coupa (GSB)",
+      "cardLabel": "Coupa GSB"
+    },
+    {
+      "id": "coho-tresidder",
+      "label": "CoHo (Tresidder)",
+      "cardLabel": "CoHo"
+    },
+    {
+      "id": "coho-alumni-center",
+      "label": "CoHo (Alumni Center)",
+      "cardLabel": "CoHo Alumni Ctr"
+    },
+    {
+      "id": "starbucks-tresidder",
+      "label": "Starbucks (Tresidder)",
+      "cardLabel": "Starbucks"
+    },
+    {
+      "id": "forbes-family-cafe",
+      "label": "Forbes Family Café (Huang)",
+      "cardLabel": "Forbes Café"
+    },
+    {
+      "id": "olives-cafe",
+      "label": "Olives (Wallenberg Hall)",
+      "cardLabel": "Olives"
+    },
+    {
+      "id": "med-cafe",
+      "label": "Med Café (LKSC)",
+      "cardLabel": "Med Café"
+    },
+    {
+      "id": "ume-tea",
+      "label": "UMe Tea (TAP)",
+      "cardLabel": "UMe Tea"
+    },
+    {
+      "id": "on-call-cafe",
+      "label": "On Call Café (Old Union)",
+      "cardLabel": "On Call Café"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "decadence",
+      "label": "Decadence (Tresidder)",
+      "cardLabel": "Decadence",
+      "group": "On campus"
+    },
+    {
+      "id": "decadence-mini-market",
+      "label": "Decadence Mini Market (Tresidder)",
+      "cardLabel": "Decadence Mkt",
+      "group": "On campus"
+    },
+    {
+      "id": "kikka-sushi",
+      "label": "Kikka Sushi (Tresidder)",
+      "cardLabel": "Kikka Sushi",
+      "group": "On campus"
+    },
+    {
+      "id": "panda-express-tresidder",
+      "label": "Panda Express (Tresidder)",
+      "cardLabel": "Panda Express",
+      "group": "On campus"
+    },
+    {
+      "id": "sajj-tresidder",
+      "label": "SAJJ Mediterranean (Tresidder)",
+      "cardLabel": "SAJJ",
+      "group": "On campus"
+    },
+    {
+      "id": "subway-tresidder",
+      "label": "Subway (Tresidder)",
+      "cardLabel": "Subway",
+      "group": "On campus"
+    },
+    {
+      "id": "wetzels-pretzels",
+      "label": "Wetzel's Pretzels (Tresidder)",
+      "cardLabel": "Wetzel's",
+      "group": "On campus"
+    },
+    {
+      "id": "zaidas-kitchen",
+      "label": "Zaida's Kitchen (Tresidder)",
+      "cardLabel": "Zaida's Kitchen",
+      "group": "On campus"
+    },
+    {
+      "id": "treehouse",
+      "label": "Treehouse (Tresidder)",
+      "cardLabel": "Treehouse",
+      "group": "On campus"
+    },
+    {
+      "id": "the-axe-and-palm",
+      "label": "The Axe & Palm (TAP, Old Union)",
+      "cardLabel": "TAP",
+      "group": "On campus"
+    },
+    {
+      "id": "rays-grill",
+      "label": "Ray's Grill (Escondido Village)",
+      "cardLabel": "Ray's Grill",
+      "group": "On campus"
+    },
+    {
+      "id": "evgr-pub",
+      "label": "EVGR Pub & Brewery",
+      "cardLabel": "EVGR Pub",
+      "group": "On campus"
+    },
+    {
+      "id": "market-at-munger",
+      "label": "The Market at Munger",
+      "cardLabel": "Munger Market",
+      "group": "On campus"
+    },
+    {
+      "id": "arbuckle",
+      "label": "Arbuckle Dining Pavilion (GSB)",
+      "cardLabel": "Arbuckle",
+      "group": "On campus"
+    },
+    {
+      "id": "kali",
+      "label": "Kali",
+      "cardLabel": "Kali",
+      "group": "On campus"
+    },
+    {
+      "id": "blend",
+      "label": "Blend",
+      "cardLabel": "Blend",
+      "group": "On campus"
+    }
+  ],
+  "studySpots": [
+    {
+      "id": "green-library",
+      "label": "Green Library",
+      "cardLabel": "Green Library",
+      "group": "Libraries"
+    },
+    {
+      "id": "lathrop-library",
+      "label": "Lathrop Library",
+      "cardLabel": "Lathrop",
+      "group": "Libraries"
+    },
+    {
+      "id": "east-asia-library",
+      "label": "East Asia Library",
+      "cardLabel": "East Asia Lib",
+      "group": "Libraries"
+    },
+    {
+      "id": "li-ma-science-library",
+      "label": "Li & Ma Science Library",
+      "cardLabel": "Li & Ma Science",
+      "group": "Libraries"
+    },
+    {
+      "id": "terman-engineering-library",
+      "label": "Terman Engineering Library",
+      "cardLabel": "Terman Eng Lib",
+      "group": "Libraries"
+    },
+    {
+      "id": "bowes-art-architecture-library",
+      "label": "Art & Architecture Library",
+      "cardLabel": "Art & Arch Lib",
+      "group": "Libraries"
+    },
+    {
+      "id": "music-library",
+      "label": "Music Library",
+      "cardLabel": "Music Library",
+      "group": "Libraries"
+    },
+    {
+      "id": "branner-earth-sciences-library",
+      "label": "Branner Earth Sciences Library",
+      "cardLabel": "Branner Library",
+      "group": "Libraries"
+    },
+    {
+      "id": "cubberley-education-library",
+      "label": "Cubberley Education Library",
+      "cardLabel": "Cubberley Lib",
+      "group": "Libraries"
+    },
+    {
+      "id": "classics-library",
+      "label": "Classics Library",
+      "cardLabel": "Classics Library",
+      "group": "Libraries"
+    },
+    {
+      "id": "tanner-philosophy-library",
+      "label": "Tanner Philosophy Library",
+      "cardLabel": "Tanner Library",
+      "group": "Libraries"
+    },
+    {
+      "id": "robert-crown-law-library",
+      "label": "Law Library",
+      "cardLabel": "Law Library",
+      "group": "Libraries"
+    },
+    {
+      "id": "gsb-business-library",
+      "label": "GSB Library",
+      "cardLabel": "Business Library",
+      "group": "Libraries"
+    },
+    {
+      "id": "lane-medical-library",
+      "label": "Lane Medical Library",
+      "cardLabel": "Lane Medical Lib",
+      "group": "Libraries"
+    },
+    {
+      "id": "huang-engineering-center",
+      "label": "Huang",
+      "cardLabel": "Huang",
+      "group": "Around campus"
+    },
+    {
+      "id": "y2e2",
+      "label": "Y2E2",
+      "cardLabel": "Y2E2",
+      "group": "Around campus"
+    },
+    {
+      "id": "tresidder-union",
+      "label": "Tresidder",
+      "cardLabel": "Tresidder",
+      "group": "Around campus"
+    },
+    {
+      "id": "coho",
+      "label": "CoHo",
+      "cardLabel": "CoHo",
+      "group": "Around campus"
+    },
+    {
+      "id": "old-union",
+      "label": "Old Union",
+      "cardLabel": "Old Union",
+      "group": "Around campus"
+    },
+    {
+      "id": "d-school",
+      "label": "d.school",
+      "cardLabel": "d.school",
+      "group": "Around campus"
+    },
+    {
+      "id": "coupa-cafe-green",
+      "label": "Coupa (Green Library)",
+      "cardLabel": "Coupa (Green)",
+      "group": "Around campus"
+    },
+    {
+      "id": "law-school-terrace",
+      "label": "Law School Terrace",
+      "cardLabel": "Law Terrace",
+      "group": "Around campus"
+    },
+    {
+      "id": "wallenberg-hall",
+      "label": "Wallenberg Hall",
+      "cardLabel": "Wallenberg",
+      "group": "Around campus"
+    },
+    {
+      "id": "community-centers",
+      "label": "Community centers",
+      "cardLabel": "Community Ctrs",
+      "group": "Around campus"
+    },
+    {
+      "id": "meyer-green",
+      "label": "Meyer Green",
+      "cardLabel": "Meyer Green",
+      "group": "Around campus"
+    },
+    {
+      "id": "dorm-lounge",
+      "label": "A dorm lounge",
+      "cardLabel": "Dorm Lounge",
+      "group": "Home"
+    },
+    {
+      "id": "dorm-room",
+      "label": "My dorm room",
+      "cardLabel": "Dorm Room",
+      "group": "Home"
+    }
+  ],
+  "gyms": [
+    {
+      "id": "aoerc",
+      "label": "AOERC",
+      "cardLabel": "AOERC"
+    },
+    {
+      "id": "acsr",
+      "label": "Arrillaga Sports Center",
+      "cardLabel": "ACSR"
+    },
+    {
+      "id": "avery-rec-pool",
+      "label": "Avery Rec Pool (AOERC)",
+      "cardLabel": "Avery Rec Pool"
+    },
+    {
+      "id": "aoerc-climbing-wall",
+      "label": "Climbing wall (AOERC)",
+      "cardLabel": "Climbing Wall"
+    },
+    {
+      "id": "outdoor-fitness-court",
+      "label": "Outdoor Fitness Court",
+      "cardLabel": "Fitness Court"
+    },
+    {
+      "id": "cobb-track-angell-field",
+      "label": "Cobb Track",
+      "cardLabel": "Cobb Track"
+    },
+    {
+      "id": "the-dish",
+      "label": "The Dish",
+      "cardLabel": "The Dish"
+    },
+    {
+      "id": "perimeter-trail",
+      "label": "Perimeter Trail",
+      "cardLabel": "Perimeter Trail"
+    },
+    {
+      "id": "west-campus-tennis",
+      "label": "West Campus tennis courts",
+      "cardLabel": "Tennis Courts"
+    },
+    {
+      "id": "roble-gym",
+      "label": "Roble Gym",
+      "cardLabel": "Roble Gym"
+    },
+    {
+      "id": "red-barn",
+      "label": "Red Barn",
+      "cardLabel": "Red Barn"
+    }
+  ],
+  "lounges": [
+    {
+      "id": "branner",
+      "label": "Branner",
+      "cardLabel": "Branner",
+      "group": "Branner Hall"
+    },
+    {
+      "id": "crothers",
+      "label": "Crothers",
+      "cardLabel": "Crothers",
+      "group": "Crothers Hall"
+    },
+    {
+      "id": "alondra",
+      "label": "Alondra",
+      "cardLabel": "Alondra",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "mirlo",
+      "label": "Mirlo",
+      "cardLabel": "Mirlo",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "castano",
+      "label": "Castaño",
+      "cardLabel": "Castaño",
+      "group": "Gerhard Casper Quad"
+    },
+    {
+      "id": "lantana",
+      "label": "Lantana",
+      "cardLabel": "Lantana",
+      "group": "Gerhard Casper Quad"
+    },
+    {
+      "id": "robinson",
+      "label": "Robinson",
+      "cardLabel": "Robinson",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "schiff",
+      "label": "Schiff",
+      "cardLabel": "Schiff",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "west-lagunita",
+      "label": "West Lagunita (Eucalipto & Granada)",
+      "cardLabel": "West Lag",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "donner",
+      "label": "Donner",
+      "cardLabel": "Donner",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "larkin",
+      "label": "Larkin",
+      "cardLabel": "Larkin",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "arroyo",
+      "label": "Arroyo",
+      "cardLabel": "Arroyo",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "cedro",
+      "label": "Cedro",
+      "cardLabel": "Cedro",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "rinconada",
+      "label": "Rinconada",
+      "cardLabel": "Rinconada",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "soto",
+      "label": "Soto",
+      "cardLabel": "Soto",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "cardenal",
+      "label": "Cardenal",
+      "cardLabel": "Cardenal",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "potter",
+      "label": "Potter",
+      "cardLabel": "Potter",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "ujamaa",
+      "label": "Ujamaa",
+      "cardLabel": "Ujamaa",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "burbank",
+      "label": "Burbank",
+      "cardLabel": "Burbank",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "casa-zapata",
+      "label": "Casa Zapata",
+      "cardLabel": "Casa Zapata",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "sally-ride",
+      "label": "Sally Ride",
+      "cardLabel": "Sally Ride",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "junipero",
+      "label": "Junipero",
+      "cardLabel": "Junipero",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "okada",
+      "label": "Okada",
+      "cardLabel": "Okada",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "otero",
+      "label": "Otero",
+      "cardLabel": "Otero",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "muwekma-tah-ruk",
+      "label": "Muwekma-Tah-Ruk",
+      "cardLabel": "Muwekma-Tah-Ruk",
+      "group": "The Row"
+    },
+    {
+      "id": "crothers-memorial",
+      "label": "Crothers Memorial",
+      "cardLabel": "Cro Mem",
+      "group": "Crothers Hall"
+    },
+    {
+      "id": "faisan",
+      "label": "Faisan",
+      "cardLabel": "Faisan",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "gavilan",
+      "label": "Gavilan",
+      "cardLabel": "Gavilan",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "loro",
+      "label": "Loro",
+      "cardLabel": "Loro",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "paloma",
+      "label": "Paloma",
+      "cardLabel": "Paloma",
+      "group": "Florence Moore Hall (FloMo)"
+    },
+    {
+      "id": "kimball",
+      "label": "Kimball",
+      "cardLabel": "Kimball",
+      "group": "Gerhard Casper Quad"
+    },
+    {
+      "id": "ng",
+      "label": "Ng",
+      "cardLabel": "Ng",
+      "group": "Gerhard Casper Quad"
+    },
+    {
+      "id": "adams",
+      "label": "Adams",
+      "cardLabel": "Adams",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "treat",
+      "label": "EAST (Treat)",
+      "cardLabel": "EAST (Treat)",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "murray",
+      "label": "Murray",
+      "cardLabel": "Murray",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "yost",
+      "label": "Yost",
+      "cardLabel": "Yost",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "govco-suites",
+      "label": "Governor's Corner Suites (Anderson, Griffin, Jenkins, Marx)",
+      "cardLabel": "GovCo Suites",
+      "group": "Governor's Corner"
+    },
+    {
+      "id": "adelfa",
+      "label": "Adelfa",
+      "cardLabel": "Adelfa",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "meier",
+      "label": "Meier",
+      "cardLabel": "Meier",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "naranja",
+      "label": "Naranja",
+      "cardLabel": "Naranja",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "norcliffe",
+      "label": "Norcliffe",
+      "cardLabel": "Norcliffe",
+      "group": "Lagunita Court"
+    },
+    {
+      "id": "roble",
+      "label": "Roble",
+      "cardLabel": "Roble",
+      "group": "Roble Hall"
+    },
+    {
+      "id": "toyon",
+      "label": "Toyon",
+      "cardLabel": "Toyon",
+      "group": "Toyon Hall"
+    },
+    {
+      "id": "twain",
+      "label": "Twain",
+      "cardLabel": "Twain",
+      "group": "Stern Hall"
+    },
+    {
+      "id": "trancos",
+      "label": "Trancos",
+      "cardLabel": "Trancos",
+      "group": "Wilbur Hall"
+    },
+    {
+      "id": "mirrielees",
+      "label": "Mirrielees",
+      "cardLabel": "Mirrielees",
+      "group": "Mirrielees"
+    },
+    {
+      "id": "duan",
+      "label": "EVGR-A Duan",
+      "cardLabel": "Duan",
+      "group": "EVGR-A"
+    }
+  ],
+  "greekRow": [
+    {
+      "id": "kappa-alpha-order",
+      "label": "KA",
+      "cardLabel": "KA"
+    },
+    {
+      "id": "sigma-nu",
+      "label": "SNu",
+      "cardLabel": "SNu"
+    },
+    {
+      "id": "sigma-phi-epsilon",
+      "label": "SigEp",
+      "cardLabel": "SigEp"
+    },
+    {
+      "id": "kappa-sigma",
+      "label": "KSig",
+      "cardLabel": "KSig"
+    },
+    {
+      "id": "phi-kappa-psi",
+      "label": "Phi Psi",
+      "cardLabel": "Phi Psi"
+    },
+    {
+      "id": "sigma-chi",
+      "label": "Sig Chi",
+      "cardLabel": "Sig Chi"
+    }
+  ],
+  "departments": [
+    {
+      "id": "anthro",
+      "label": "Anthropology",
+      "cardLabel": "Anthropology",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "ANTHRO"
+    },
+    {
+      "id": "artstudi",
+      "label": "Art Studio",
+      "cardLabel": "Art Studio",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "ARTSTUDI"
+    },
+    {
+      "id": "bio",
+      "label": "Biology",
+      "cardLabel": "Biology",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "BIO"
+    },
+    {
+      "id": "chem",
+      "label": "Chemistry",
+      "cardLabel": "Chemistry",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "CHEM"
+    },
+    {
+      "id": "chinlang",
+      "label": "Chinese Language",
+      "cardLabel": "Chinese Lang",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "CHINLANG"
+    },
+    {
+      "id": "comm",
+      "label": "Communication",
+      "cardLabel": "Communication",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "COMM"
+    },
+    {
+      "id": "econ",
+      "label": "Economics",
+      "cardLabel": "Economics",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "ECON"
+    },
+    {
+      "id": "english",
+      "label": "English",
+      "cardLabel": "English",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "ENGLISH"
+    },
+    {
+      "id": "history",
+      "label": "History",
+      "cardLabel": "History",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "HISTORY"
+    },
+    {
+      "id": "humbio",
+      "label": "Human Biology",
+      "cardLabel": "Human Biology",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "HUMBIO"
+    },
+    {
+      "id": "intnlrel",
+      "label": "International Relations",
+      "cardLabel": "Intl Relations",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "INTNLREL"
+    },
+    {
+      "id": "linguist",
+      "label": "Linguistics",
+      "cardLabel": "Linguistics",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "LINGUIST"
+    },
+    {
+      "id": "math",
+      "label": "Mathematics",
+      "cardLabel": "Math",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "MATH"
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "cardLabel": "Music",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "MUSIC"
+    },
+    {
+      "id": "phil",
+      "label": "Philosophy",
+      "cardLabel": "Philosophy",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "PHIL"
+    },
+    {
+      "id": "physics",
+      "label": "Physics",
+      "cardLabel": "Physics",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "PHYSICS"
+    },
+    {
+      "id": "polisci",
+      "label": "Political Science",
+      "cardLabel": "Political Sci",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "POLISCI"
+    },
+    {
+      "id": "psych",
+      "label": "Psychology",
+      "cardLabel": "Psychology",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "PSYCH"
+    },
+    {
+      "id": "publpol",
+      "label": "Public Policy",
+      "cardLabel": "Public Policy",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "PUBLPOL"
+    },
+    {
+      "id": "soc",
+      "label": "Sociology",
+      "cardLabel": "Sociology",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "SOC"
+    },
+    {
+      "id": "spanlang",
+      "label": "Spanish Language",
+      "cardLabel": "Spanish Lang",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "SPANLANG"
+    },
+    {
+      "id": "stats",
+      "label": "Statistics",
+      "cardLabel": "Statistics",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "STATS"
+    },
+    {
+      "id": "symsys",
+      "label": "Symbolic Systems",
+      "cardLabel": "Symbolic Systems",
+      "group": "Humanities & Sciences",
+      "school": "School of Humanities & Sciences",
+      "code": "SYMSYS"
+    },
+    {
+      "id": "aa",
+      "label": "Aeronautics & Astronautics",
+      "cardLabel": "Aero/Astro",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "AA"
+    },
+    {
+      "id": "bioe",
+      "label": "Bioengineering",
+      "cardLabel": "Bioengineering",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "BIOE"
+    },
+    {
+      "id": "chemeng",
+      "label": "Chemical Engineering",
+      "cardLabel": "Chemical Eng",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "CHEMENG"
+    },
+    {
+      "id": "cee",
+      "label": "Civil & Environmental Engineering",
+      "cardLabel": "Civil & Env Eng",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "CEE"
+    },
+    {
+      "id": "cs",
+      "label": "Computer Science",
+      "cardLabel": "Computer Science",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "CS"
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "cardLabel": "Design",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "DESIGN"
+    },
+    {
+      "id": "ee",
+      "label": "Electrical Engineering",
+      "cardLabel": "Electrical Eng",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "EE"
+    },
+    {
+      "id": "engr",
+      "label": "Engineering",
+      "cardLabel": "Engineering",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "ENGR"
+    },
+    {
+      "id": "mse",
+      "label": "Management Science & Engineering",
+      "cardLabel": "MS&E",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "MS&E"
+    },
+    {
+      "id": "me",
+      "label": "Mechanical Engineering",
+      "cardLabel": "Mechanical Eng",
+      "group": "Engineering",
+      "school": "School of Engineering",
+      "code": "ME"
+    },
+    {
+      "id": "earthsys",
+      "label": "Earth Systems",
+      "cardLabel": "Earth Systems",
+      "group": "Sustainability",
+      "school": "Doerr School of Sustainability",
+      "code": "EARTHSYS"
+    },
+    {
+      "id": "college",
+      "label": "COLLEGE",
+      "cardLabel": "COLLEGE",
+      "group": "Undergraduate Education",
+      "school": "Office of Vice Provost for Undergraduate Education",
+      "code": "COLLEGE"
+    },
+    {
+      "id": "pwr",
+      "label": "Program in Writing & Rhetoric",
+      "cardLabel": "PWR",
+      "group": "Undergraduate Education",
+      "school": "Office of Vice Provost for Undergraduate Education",
+      "code": "PWR"
+    },
+    {
+      "id": "sle",
+      "label": "SLE",
+      "cardLabel": "SLE",
+      "group": "Undergraduate Education",
+      "school": "Office of Vice Provost for Undergraduate Education",
+      "code": "SLE"
+    },
+    {
+      "id": "athletic",
+      "label": "Athletics & Club Sports",
+      "cardLabel": "Athletics",
+      "group": "Athletics & PE",
+      "school": "Department of Athletics, Physical Education and Recreation",
+      "code": "ATHLETIC"
+    }
+  ]
+}
