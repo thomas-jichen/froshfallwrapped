@@ -9,6 +9,8 @@ export type Option = {
   group?: string;
   school?: string;
   code?: string;
+  /** false = never suggest it under "Never been" on the card (e.g. your own dorm room). */
+  neverBeen?: boolean;
 };
 
 const all = raw as unknown as Record<OptionsKey, Option[]>;

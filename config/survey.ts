@@ -7,7 +7,7 @@
  *  - Places live in config/options.json (same rule: ids are permanent).
  */
 
-export const configVersion = "2026-12-03.2";
+export const configVersion = "2026-12-03.3";
 
 export const dates = {
   /** Survey stops accepting answers (enforced server-side and in the database). */
@@ -308,7 +308,7 @@ export const questions: Question[] = [
     cardTitle: "Study spots",
     neverBeen: true,
     headline: "Where have you studied?",
-    sub: "Tap every spot you've used. Star up to 2 go-tos.",
+    sub: "Star up to 2 go-tos.",
     favoriteNoun: "go-to",
   },
   {

@@ -15,7 +15,7 @@ const SAMPLE: Answers = {
   lateNight: { tried: ["arrillaga-nights", "the-axe-and-palm"], favorites: ["arrillaga-nights"] },
   cafes: { tried: ["coupa-green-library", "coho-tresidder", "starbucks-tresidder"], favorites: ["coho-tresidder"] },
   restaurants: { tried: ["kikka-sushi", "kali", "blend", "the-axe-and-palm"], favorites: ["kali"] },
-  studySpots: { tried: ["green-library", "lathrop-library", "huang-engineering-center", "dorm-room"], favorites: ["green-library"] },
+  studySpots: { tried: ["green-library", "lathrop-library", "engineering-quad", "dorm-room"], favorites: ["green-library"] },
   greekRow: { tried: [], favorites: [] },
   departments: { tried: ["cs", "math", "pwr"], favorites: ["cs"] },
   lateNights: "6-15",

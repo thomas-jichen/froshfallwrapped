@@ -68,7 +68,7 @@ export function buildCard(answers: Answers, seed: string): CardModel {
 
     if (cq.neverBeen) {
       const triedSet = new Set(tried);
-      for (const o of all) if (!triedSet.has(o.id)) neverPool.push(o.cardLabel);
+      for (const o of all) if (!triedSet.has(o.id) && o.neverBeen !== false) neverPool.push(o.cardLabel);
     }
   }
 

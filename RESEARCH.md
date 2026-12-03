@@ -275,6 +275,8 @@ This file records where every option in the survey's place and department lists 
 
 ## studySpots
 
+> **Update 2026-12-03:** Thomas condensed this to 12 general locations: Green, Lathrop, science & engineering libraries, another library, Engineering Quad, Main Quad, Tresidder, Old Union, CoHo, outside, dorm lounge, dorm room. The research below is kept for reference only.
+
 **Shipped: 27.** Libraries 14, Around campus 11, Home 2.
 
 **Sources**

@@ -384,92 +384,33 @@
     },
     {
       "id": "lathrop-library",
-      "label": "Lathrop Library",
+      "label": "Lathrop",
       "cardLabel": "Lathrop",
       "group": "Libraries"
     },
     {
-      "id": "east-asia-library",
-      "label": "East Asia Library",
-      "cardLabel": "East Asia Lib",
+      "id": "science-eng-libraries",
+      "label": "Science & engineering libraries",
+      "cardLabel": "Sci/Eng Library",
       "group": "Libraries"
     },
     {
-      "id": "li-ma-science-library",
-      "label": "Li & Ma Science Library",
-      "cardLabel": "Li & Ma Science",
-      "group": "Libraries"
+      "id": "other-library",
+      "label": "Another library",
+      "cardLabel": "Another library",
+      "group": "Libraries",
+      "neverBeen": false
     },
     {
-      "id": "terman-engineering-library",
-      "label": "Terman Engineering Library",
-      "cardLabel": "Terman Eng Lib",
-      "group": "Libraries"
-    },
-    {
-      "id": "bowes-art-architecture-library",
-      "label": "Art & Architecture Library",
-      "cardLabel": "Art & Arch Lib",
-      "group": "Libraries"
-    },
-    {
-      "id": "music-library",
-      "label": "Music Library",
-      "cardLabel": "Music Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "branner-earth-sciences-library",
-      "label": "Branner Earth Sciences Library",
-      "cardLabel": "Branner Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "cubberley-education-library",
-      "label": "Cubberley Education Library",
-      "cardLabel": "Cubberley Lib",
-      "group": "Libraries"
-    },
-    {
-      "id": "classics-library",
-      "label": "Classics Library",
-      "cardLabel": "Classics Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "tanner-philosophy-library",
-      "label": "Tanner Philosophy Library",
-      "cardLabel": "Tanner Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "robert-crown-law-library",
-      "label": "Law Library",
-      "cardLabel": "Law Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "gsb-business-library",
-      "label": "GSB Library",
-      "cardLabel": "Business Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "lane-medical-library",
-      "label": "Lane Medical Library",
-      "cardLabel": "Lane Medical Lib",
-      "group": "Libraries"
-    },
-    {
-      "id": "huang-engineering-center",
-      "label": "Huang",
-      "cardLabel": "Huang",
+      "id": "engineering-quad",
+      "label": "Engineering Quad (Huang, Y2E2…)",
+      "cardLabel": "Engineering Quad",
       "group": "Around campus"
     },
     {
-      "id": "y2e2",
-      "label": "Y2E2",
-      "cardLabel": "Y2E2",
+      "id": "main-quad",
+      "label": "Main Quad",
+      "cardLabel": "Main Quad",
       "group": "Around campus"
     },
     {
@@ -479,64 +420,37 @@
       "group": "Around campus"
     },
     {
-      "id": "coho",
-      "label": "CoHo",
-      "cardLabel": "CoHo",
-      "group": "Around campus"
-    },
-    {
       "id": "old-union",
       "label": "Old Union",
       "cardLabel": "Old Union",
       "group": "Around campus"
     },
     {
-      "id": "d-school",
-      "label": "d.school",
-      "cardLabel": "d.school",
+      "id": "coho",
+      "label": "CoHo",
+      "cardLabel": "CoHo",
       "group": "Around campus"
     },
     {
-      "id": "coupa-cafe-green",
-      "label": "Coupa (Green Library)",
-      "cardLabel": "Coupa (Green)",
-      "group": "Around campus"
-    },
-    {
-      "id": "law-school-terrace",
-      "label": "Law School Terrace",
-      "cardLabel": "Law Terrace",
-      "group": "Around campus"
-    },
-    {
-      "id": "wallenberg-hall",
-      "label": "Wallenberg Hall",
-      "cardLabel": "Wallenberg",
-      "group": "Around campus"
-    },
-    {
-      "id": "community-centers",
-      "label": "Community centers",
-      "cardLabel": "Community Ctrs",
-      "group": "Around campus"
-    },
-    {
-      "id": "meyer-green",
-      "label": "Meyer Green",
-      "cardLabel": "Meyer Green",
-      "group": "Around campus"
+      "id": "outside",
+      "label": "Outside (Meyer Green, the Oval…)",
+      "cardLabel": "Outside",
+      "group": "Around campus",
+      "neverBeen": false
     },
     {
       "id": "dorm-lounge",
       "label": "A dorm lounge",
       "cardLabel": "Dorm Lounge",
-      "group": "Home"
+      "group": "Home",
+      "neverBeen": false
     },
     {
       "id": "dorm-room",
       "label": "My dorm room",
       "cardLabel": "Dorm Room",
-      "group": "Home"
+      "group": "Home",
+      "neverBeen": false
     }
   ],
   "greekRow": [
