@@ -344,7 +344,7 @@ export const copy = {
     lines: [
       "Every campus sorts itself. We joked about it as the 500s.",
       "It's real, it's arbitrary, and it decides who you meet unless you notice it. This makes it visible so we can step outside it.",
-      "A few minutes on how you actually spent your first quarter. Get your card tonight; the full Wrapped drops over break.",
+      "A few minutes on how you actually spent your first quarter. The full Wrapped drops over break.",
     ],
     start: "Start",
     resume: "Pick up where you left off",
