@@ -61,7 +61,6 @@ export function GoogleSignIn({
           <GoogleMark />
           {copy.button}
         </Button>
-        <p className="mt-4 text-center text-caption text-fg-2">{copy.note}</p>
         {process.env.NODE_ENV !== "production" ? (
           // Local `next dev` only: try the real screens without Google. Nothing is saved.
           <Link

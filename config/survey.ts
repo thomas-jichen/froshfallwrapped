@@ -404,7 +404,6 @@ export const copy = {
     headline: "Sign in with Stanford",
     sub: "Use your @stanford.edu Google account. Frosh only.",
     button: "Continue with Google",
-    note: "We keep your name and email to confirm you're at Stanford and reach you about your Wrapped.",
     notStanford: "That wasn't a Stanford account. Pick your @stanford.edu one.",
     failed: "Sign-in didn't finish. Try again.",
     notConfigured: "Sign-in isn't set up on this copy yet.",
