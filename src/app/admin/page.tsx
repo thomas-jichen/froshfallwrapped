@@ -39,7 +39,7 @@ export default async function AdminPage() {
 
   const metrics: [string, string, string?][] = [
     ["Completed", `${c.submitted} / ${goal.target}`, "toward the 500 goal"],
-    ["Completion rate", pct(c.submitted, c.participants), `${c.submitted} of ${c.participants} who attested`],
+    ["Completion rate", pct(c.submitted, c.participants), `${c.submitted} of ${c.participants} who signed in`],
     ["Started, not finished", String(c.started - c.submitted)],
     ["Shares per completer", ratio(c.shares_total, c.submitted), `${c.shares_total} share taps`],
     ["Completers who shared", pct(c.completers_shared, c.submitted)],
