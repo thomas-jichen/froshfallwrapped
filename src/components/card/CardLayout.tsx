@@ -29,7 +29,8 @@ export function CardLayout({
   const caption = { fontSize: px(13), fontWeight: 500, color: C.fg2, lineHeight: 1.3 };
   const title = { fontSize: px(17), fontWeight: 700, lineHeight: 1.25 };
   const pairs: (typeof model.rows)[] = [];
-  for (let i = 0; i < model.rows.length; i += 2) pairs.push(model.rows.slice(i, i + 2));
+  const COLS = 3;
+  for (let i = 0; i < model.rows.length; i += COLS) pairs.push(model.rows.slice(i, i + COLS));
 
   return (
     <div
@@ -73,7 +74,7 @@ export function CardLayout({
           {pairs.map((pair, i) => (
             <div key={i} style={{ display: "flex", marginTop: i === 0 ? 0 : px(12) }}>
               {pair.map((r) => (
-                <div key={r.title} style={{ display: "flex", flexDirection: "column", width: "50%", paddingRight: px(16) }}>
+                <div key={r.title} style={{ display: "flex", flexDirection: "column", width: "33.33%", paddingRight: px(12) }}>
                   <div style={{ display: "flex", ...caption }}>{r.title}</div>
                   <div style={{ display: "flex", ...title, marginTop: px(2) }}>{r.value}</div>
                   {r.detail ? (
@@ -88,8 +89,15 @@ export function CardLayout({
           ))}
         </div>
 
-        {model.neverBeen.length ? (
+        {model.picks.length ? (
           <div style={{ display: "flex", flexDirection: "column", marginTop: px(24) }}>
+            <div style={{ display: "flex", ...caption }}>{copy.card.picks}</div>
+            <div style={{ display: "flex", ...title, marginTop: px(2) }}>{model.picks.join(" · ")}</div>
+          </div>
+        ) : null}
+
+        {model.neverBeen.length ? (
+          <div style={{ display: "flex", flexDirection: "column", marginTop: px(model.picks.length ? 16 : 24) }}>
             <div style={{ display: "flex", ...caption }}>{copy.card.neverBeen}</div>
             <div style={{ display: "flex", ...title, marginTop: px(2) }}>{model.neverBeen.join(" · ")}</div>
           </div>

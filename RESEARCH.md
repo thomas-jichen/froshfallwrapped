@@ -21,6 +21,8 @@ This file records where every option in the survey's place and department lists 
 | gyms | 11 | 13 |
 | departments | 38 | 166 (of 254 codes) |
 
+> **Update 2026-12-03 (survey rework):** Study spots, late night, departments and lounges were cut. Cafes and restaurants were merged into one 16-item `eatElsewhere` list (dropped: Coupa Huang, TA Café GSB, CoHo Alumni Center, Med Café, Decadence Mini Market, Subway, Wetzel's, Zaida's, Ray's Grill, EVGR Pub, Market at Munger, Arbuckle). New `traditions` list: Band Run (NSO), Mausoleum Party, Gaieties, Big Game (all fall, per Stanford OSE / Stanford Report) and fountain hopping. Full Moon on the Quad was left out because it is held in spring. Sections below for cut lists are kept for reference only.
+
 ## Prune before launch
 
 1. **Restaurants (16) and cafes (12):** Thomas said he'll cut these himself. He has already cut restaurants to on-campus only. The weakest remaining candidates in the notes:

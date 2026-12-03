@@ -21,6 +21,8 @@ import { ChecklistQuestion } from "./ChecklistQuestion";
 import { SingleSelectQuestion } from "./SingleSelectQuestion";
 import { SliderQuestion } from "./SliderQuestion";
 import { OptInQuestion } from "./OptInQuestion";
+import { ChoiceQuestion } from "./ChoiceQuestion";
+import { PairsQuestion } from "./PairsQuestion";
 
 const SAVE_ERRORS: Record<string, string> = {
   "signed-out": "You were signed out. Sign in again to keep going.",
@@ -125,7 +127,9 @@ export function SurveyFlow({
   function onNext() {
     if (q.type === "optin") return void finish(false);
     let value = answers[q.id];
-    if (q.type === "checklist") {
+    if (q.type === "pairs") {
+      value = isChecklistAnswer(value) ? value : { tried: [], favorites: [] };
+    } else if (q.type === "checklist") {
       const v = isChecklistAnswer(value) ? value : { tried: [], favorites: [], other: null };
       value = { ...v, other: v.other?.trim() ? v.other.trim() : null };
     }
@@ -142,7 +146,7 @@ export function SurveyFlow({
 
   const current = answers[q.id];
   const canNext =
-    q.type === "checklist" || q.type === "optin" ? true : typeof current === "string" && current.length > 0;
+    q.type === "checklist" || q.type === "pairs" || q.type === "optin" ? true : typeof current === "string" && current.length > 0;
 
   // Rise shapes climb with the number you pick.
   const level = (() => {
@@ -161,7 +165,7 @@ export function SurveyFlow({
           seed={section}
           level={level}
           // Lists fill the screen, so their shapes recede; sliders and statements get full strength.
-          className={q.type === "single" || q.type === "checklist" ? "opacity-30" : "opacity-90"}
+          className={q.type === "slider" || q.type === "optin" ? "opacity-90" : "opacity-30"}
         />
       }
     >
@@ -200,6 +204,22 @@ export function SurveyFlow({
           <ChecklistQuestion
             question={q}
             options={optionsFor(q.optionsKey)}
+            value={isChecklistAnswer(current) ? current : null}
+            onChange={(v: ChecklistAnswer) => setAnswers((a) => ({ ...a, [q.id]: v }))}
+          />
+        ) : q.type === "choice" ? (
+          <ChoiceQuestion
+            question={q}
+            value={typeof current === "string" ? current : null}
+            onChange={(id) => {
+              setAnswers((a) => ({ ...a, [q.id]: id }));
+              persist(() => saveAnswer(q.id, id));
+              advanceTimer.current = window.setTimeout(() => go(index + 1), 320);
+            }}
+          />
+        ) : q.type === "pairs" ? (
+          <PairsQuestion
+            question={q}
             value={isChecklistAnswer(current) ? current : null}
             onChange={(v: ChecklistAnswer) => setAnswers((a) => ({ ...a, [q.id]: v }))}
           />

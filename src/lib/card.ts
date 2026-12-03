@@ -4,6 +4,7 @@ import {
   questions,
   site,
   type ChecklistQuestion,
+  type PairsQuestion,
   type SliderQuestion,
 } from "@config/survey";
 import { findOption, optionsFor } from "@/lib/options";
@@ -12,15 +13,15 @@ import { seededShuffle } from "@/lib/rng";
 
 export type CardRow = { title: string; value: string; detail?: string };
 
-/** The card fits 8 rows (6 when the friends line is on). When more categories have answers, keep these first. */
-const MAX_ROWS = 8;
-const ROW_PRIORITY = ["dorm", "diningHalls", "studySpots", "greekRow", "restaurants", "cafes", "departments", "lateNight"];
+/** Rows sit three across; 6 fit. When more categories have answers, keep these first. */
+const MAX_ROWS = 6;
+const ROW_PRIORITY = ["dorm", "diningHalls", "eatElsewhere", "greekRow", "traditions"];
 
 /** Opt-in extras. Both default off; only the person themself can turn them on, per render. */
 export type CardShow = { friends: boolean; situationships: boolean };
 export const SHOW_NONE: CardShow = { friends: false, situationships: false };
 
-const FRIEND_IDS = ["friendGroup", "peopleKnown", "knownBy"] as const;
+const FRIEND_IDS = ["friendGroup", "knownBy"] as const;
 
 function sliderCardLabel(answers: Answers, id: string): string | undefined {
   const q = questionById(id);
@@ -53,6 +54,8 @@ export type CardModel = {
   hero: number;
   heroCaption: string;
   rows: CardRow[];
+  /** This-or-that picks, e.g. ["Wilbur", "Lathrop", "Night owl"]. */
+  picks: string[];
   neverBeen: string[];
   numbers: string[];
   /** Friend numbers and situationships, only when the person turned them on. */
@@ -72,11 +75,7 @@ export function buildCard(answers: Answers, seed: string, show: CardShow = SHOW_
 
   const dormQ = questionById("dorm");
   const dorm = dormQ?.type === "single" ? findOption(dormQ.optionsKey, answers.dorm as string) : undefined;
-  const ratingQ = questionById("dormRating") as SliderQuestion | undefined;
-  const rating = ratingQ?.buckets.find((b) => b.id === answers.dormRating);
-  if (dorm) {
-    rows.push({ key: "dorm", title: "Dorm", value: dorm.cardLabel, detail: rating?.cardLabel });
-  }
+  if (dorm) rows.push({ key: "dorm", title: "Dorm", value: dorm.cardLabel });
 
   let hero = 0;
   const neverPool: string[] = [];
@@ -84,13 +83,14 @@ export function buildCard(answers: Answers, seed: string, show: CardShow = SHOW_
   for (const q of questions) {
     if (q.type !== "checklist") continue;
     const cq = q as ChecklistQuestion;
+    if (cq.card === "hidden") continue;
     const a = answers[cq.id];
     const all = optionsFor(cq.optionsKey);
     if (!isChecklistAnswer(a)) continue;
 
     const tried = a.tried.filter((id) => all.some((o) => o.id === id));
     const count = tried.length + (a.other ? 1 : 0);
-    if (cq.id !== "departments") hero += count;
+    if (cq.card === "place") hero += count;
 
     const fav = findOption(cq.optionsKey, a.favorites[0]);
     if (count > 0) rows.push({
@@ -112,6 +112,17 @@ export function buildCard(answers: Answers, seed: string, show: CardShow = SHOW_
     .map((q) => q.buckets.find((b) => b.id === answers[q.id])?.cardLabel)
     .filter((s): s is string => Boolean(s));
 
+  const picks: string[] = [];
+  for (const q of questions) {
+    if (q.type !== "pairs") continue;
+    const a = answers[q.id];
+    if (!isChecklistAnswer(a)) continue;
+    for (const pair of (q as PairsQuestion).pairs) {
+      const pick = pair.options.find((o) => a.tried.includes(o.id));
+      if (pick) picks.push(pick.label);
+    }
+  }
+
   const social: string[] = [];
   if (show.friends) for (const id of FRIEND_IDS) {
     const l = sliderCardLabel(answers, id);
@@ -123,12 +134,13 @@ export function buildCard(answers: Answers, seed: string, show: CardShow = SHOW_
   }
 
   const rank = (k: string) => (ROW_PRIORITY.indexOf(k) + 1 || 99);
-  const keep = new Set([...rows].sort((x, y) => rank(x.key) - rank(y.key)).slice(0, social.length ? MAX_ROWS - 2 : MAX_ROWS).map((r) => r.key));
+  const keep = new Set([...rows].sort((x, y) => rank(x.key) - rank(y.key)).slice(0, MAX_ROWS).map((r) => r.key));
   const shown: CardRow[] = rows
     .filter((r) => keep.has(r.key))
     .map(({ title, value, detail }) => (detail ? { title, value, detail } : { title, value }));
 
-  const neverBeen = seededShuffle(Array.from(new Set(neverPool)), `never:${seed}`).slice(0, 2);
+  // The Friends line takes the "Never been" slot so the card never overflows.
+  const neverBeen = social.length ? [] : seededShuffle(Array.from(new Set(neverPool)), `never:${seed}`).slice(0, 2);
 
   let host = site.url;
   try {
@@ -141,6 +153,7 @@ export function buildCard(answers: Answers, seed: string, show: CardShow = SHOW_
     hero,
     heroCaption: copy.card.heroCaption,
     rows: shown,
+    picks,
     neverBeen,
     numbers,
     social,

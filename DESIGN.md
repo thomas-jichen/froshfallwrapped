@@ -57,8 +57,10 @@ Numbers use `.tabular`.
 - **Icons:** `Icon.tsx` only, on a 24 grid with a 2px round stroke. No icon library and no emoji.
 - **Check disc:** an empty ring that becomes a red disc with a check.
 - **Star:** an outline that becomes filled pink. It sits in its own 44px target.
-- **Progress:** six 3px segments, one per section, filling by question.
+- **Progress:** one 3px segment per section (five), filling by question.
 - **Sheet:** a native `<dialog>` that rises from the bottom, on a `page` background with a 1px top `line`.
+- **Choice pills:** stacked full-width outline pills with a check disc; picking one auto-advances.
+- **This-or-that:** two pills per row; the picked side turns into a white pill with a check. Tap again to clear.
 - **Slider:** 4px track with a red fill and a 28px white thumb. The big number sits above it, and a tap counts as an answer.
 
 ## Graphic: StepShapes
@@ -68,11 +70,10 @@ Stepped, stacked slices with the shape gradient, generated from a seed (`src/lib
 | Section (in survey order) | Variant |
 |---|---|
 | Friends | rise; its steps climb with the bucket you pick |
+| This or that | corner |
 | Going out | arch |
-| Food | diagonal |
-| Dorm | corner |
-| Campus | arch, flipped |
-| Optional | corner, flipped |
+| Campus | diagonal |
+| Wrap-up | corner, flipped |
 
 Usage rules:
 - List screens dim the shapes to 30% so text stays readable. Slider screens use full strength.
@@ -97,8 +98,8 @@ Usage rules:
 - **Rendering:** `CardLayout.tsx` uses flexbox and inline styles only (Satori-safe). The page scales it live, and `/api/card` renders the PNG from the same component.
 - **Content, top to bottom:**
   - Eyebrow, then the hero ("N places tried this fall").
-  - Up to 8 category rows: dorm, dining, study, classes first.
-  - "Never been" (2 places, seeded per person), then the numbers line.
-  - Optional "Friends" line (friend numbers, situationships), shown only when the person turns it on under the card. Both are off by default, and the card drops to 6 rows to make room.
+  - Up to 6 category rows, three across: dorm, dining, cafes & spots, frats, traditions.
+  - "This or that" picks, then "Never been" (2 places, seeded per person), then the numbers line.
+  - Optional "Friends" line (friend numbers, situationships), shown only when the person turns it on under the card. Both are off by default, and the line takes the place of "Never been".
   - Footer: "Full Wrapped over break" and the site host.
 - **Rules:** only your own answers. No comparisons with anyone. Sensitive questions only reach the card through the person's own toggle, never through config.

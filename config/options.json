@@ -193,264 +193,102 @@
       "cardLabel": "Wilbur"
     }
   ],
-  "lateNight": [
-    {
-      "id": "arrillaga-nights",
-      "label": "Arrillaga Nights",
-      "cardLabel": "Arrillaga Nights"
-    },
-    {
-      "id": "late-night-lakeside",
-      "label": "Late Night at Lakeside",
-      "cardLabel": "Lakeside Late"
-    },
-    {
-      "id": "the-axe-and-palm",
-      "label": "TAP (The Axe & Palm)",
-      "cardLabel": "TAP"
-    },
-    {
-      "id": "on-call-cafe",
-      "label": "On Call Café",
-      "cardLabel": "On Call Café"
-    }
-  ],
-  "cafes": [
+  "eatElsewhere": [
     {
       "id": "coupa-green-library",
       "label": "Coupa (Green Library)",
-      "cardLabel": "Coupa Green Lib"
+      "cardLabel": "Coupa Green",
+      "group": "Cafes"
     },
     {
       "id": "coupa-y2e2",
       "label": "Coupa (Y2E2)",
-      "cardLabel": "Coupa Y2E2"
-    },
-    {
-      "id": "coupa-huang",
-      "label": "Coupa (Huang)",
-      "cardLabel": "Coupa Huang"
-    },
-    {
-      "id": "coupa-gsb-ta-cafe",
-      "label": "TA Café by Coupa (GSB)",
-      "cardLabel": "Coupa GSB"
+      "cardLabel": "Coupa Y2E2",
+      "group": "Cafes"
     },
     {
       "id": "coho-tresidder",
       "label": "CoHo (Tresidder)",
-      "cardLabel": "CoHo"
-    },
-    {
-      "id": "coho-alumni-center",
-      "label": "CoHo (Alumni Center)",
-      "cardLabel": "CoHo Alumni Ctr"
+      "cardLabel": "CoHo",
+      "group": "Cafes"
     },
     {
       "id": "starbucks-tresidder",
       "label": "Starbucks (Tresidder)",
-      "cardLabel": "Starbucks"
+      "cardLabel": "Starbucks",
+      "group": "Cafes"
     },
     {
       "id": "forbes-family-cafe",
       "label": "Forbes Family Café (Huang)",
-      "cardLabel": "Forbes Café"
+      "cardLabel": "Forbes Café",
+      "group": "Cafes"
     },
     {
       "id": "olives-cafe",
       "label": "Olives (Wallenberg Hall)",
-      "cardLabel": "Olives"
-    },
-    {
-      "id": "med-cafe",
-      "label": "Med Café (LKSC)",
-      "cardLabel": "Med Café"
+      "cardLabel": "Olives",
+      "group": "Cafes"
     },
     {
       "id": "ume-tea",
       "label": "UMe Tea (TAP)",
-      "cardLabel": "UMe Tea"
+      "cardLabel": "UMe Tea",
+      "group": "Cafes"
     },
     {
       "id": "on-call-cafe",
       "label": "On Call Café (Old Union)",
-      "cardLabel": "On Call Café"
-    }
-  ],
-  "restaurants": [
-    {
-      "id": "decadence",
-      "label": "Decadence (Tresidder)",
-      "cardLabel": "Decadence",
-      "group": "On campus"
-    },
-    {
-      "id": "decadence-mini-market",
-      "label": "Decadence Mini Market (Tresidder)",
-      "cardLabel": "Decadence Mkt",
-      "group": "On campus"
-    },
-    {
-      "id": "kikka-sushi",
-      "label": "Kikka Sushi (Tresidder)",
-      "cardLabel": "Kikka Sushi",
-      "group": "On campus"
-    },
-    {
-      "id": "panda-express-tresidder",
-      "label": "Panda Express (Tresidder)",
-      "cardLabel": "Panda Express",
-      "group": "On campus"
-    },
-    {
-      "id": "sajj-tresidder",
-      "label": "SAJJ Mediterranean (Tresidder)",
-      "cardLabel": "SAJJ",
-      "group": "On campus"
-    },
-    {
-      "id": "subway-tresidder",
-      "label": "Subway (Tresidder)",
-      "cardLabel": "Subway",
-      "group": "On campus"
-    },
-    {
-      "id": "wetzels-pretzels",
-      "label": "Wetzel's Pretzels (Tresidder)",
-      "cardLabel": "Wetzel's",
-      "group": "On campus"
-    },
-    {
-      "id": "zaidas-kitchen",
-      "label": "Zaida's Kitchen (Tresidder)",
-      "cardLabel": "Zaida's Kitchen",
-      "group": "On campus"
-    },
-    {
-      "id": "treehouse",
-      "label": "Treehouse (Tresidder)",
-      "cardLabel": "Treehouse",
-      "group": "On campus"
+      "cardLabel": "On Call Café",
+      "group": "Cafes"
     },
     {
       "id": "the-axe-and-palm",
       "label": "The Axe & Palm (TAP, Old Union)",
       "cardLabel": "TAP",
-      "group": "On campus"
+      "group": "Food spots"
     },
     {
-      "id": "rays-grill",
-      "label": "Ray's Grill (Escondido Village)",
-      "cardLabel": "Ray's Grill",
-      "group": "On campus"
+      "id": "treehouse",
+      "label": "Treehouse (Tresidder)",
+      "cardLabel": "Treehouse",
+      "group": "Food spots"
     },
     {
-      "id": "evgr-pub",
-      "label": "EVGR Pub & Brewery",
-      "cardLabel": "EVGR Pub",
-      "group": "On campus"
+      "id": "kikka-sushi",
+      "label": "Kikka Sushi (Tresidder)",
+      "cardLabel": "Kikka Sushi",
+      "group": "Food spots"
     },
     {
-      "id": "market-at-munger",
-      "label": "The Market at Munger",
-      "cardLabel": "Munger Market",
-      "group": "On campus"
+      "id": "panda-express-tresidder",
+      "label": "Panda Express (Tresidder)",
+      "cardLabel": "Panda Express",
+      "group": "Food spots"
     },
     {
-      "id": "arbuckle",
-      "label": "Arbuckle Dining Pavilion (GSB)",
-      "cardLabel": "Arbuckle",
-      "group": "On campus"
+      "id": "sajj-tresidder",
+      "label": "SAJJ Mediterranean (Tresidder)",
+      "cardLabel": "SAJJ",
+      "group": "Food spots"
+    },
+    {
+      "id": "decadence",
+      "label": "Decadence (Tresidder)",
+      "cardLabel": "Decadence",
+      "group": "Food spots"
     },
     {
       "id": "kali",
       "label": "Kali",
       "cardLabel": "Kali",
-      "group": "On campus"
+      "group": "Food spots"
     },
     {
       "id": "blend",
       "label": "Blend",
       "cardLabel": "Blend",
-      "group": "On campus"
-    }
-  ],
-  "studySpots": [
-    {
-      "id": "green-library",
-      "label": "Green Library",
-      "cardLabel": "Green Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "lathrop-library",
-      "label": "Lathrop",
-      "cardLabel": "Lathrop",
-      "group": "Libraries"
-    },
-    {
-      "id": "science-eng-libraries",
-      "label": "Science & engineering libraries",
-      "cardLabel": "Sci/Eng Library",
-      "group": "Libraries"
-    },
-    {
-      "id": "other-library",
-      "label": "Another library",
-      "cardLabel": "Another library",
-      "group": "Libraries",
-      "neverBeen": false
-    },
-    {
-      "id": "engineering-quad",
-      "label": "Engineering Quad (Huang, Y2E2…)",
-      "cardLabel": "Engineering Quad",
-      "group": "Around campus"
-    },
-    {
-      "id": "main-quad",
-      "label": "Main Quad",
-      "cardLabel": "Main Quad",
-      "group": "Around campus"
-    },
-    {
-      "id": "tresidder-union",
-      "label": "Tresidder",
-      "cardLabel": "Tresidder",
-      "group": "Around campus"
-    },
-    {
-      "id": "old-union",
-      "label": "Old Union",
-      "cardLabel": "Old Union",
-      "group": "Around campus"
-    },
-    {
-      "id": "coho",
-      "label": "CoHo",
-      "cardLabel": "CoHo",
-      "group": "Around campus"
-    },
-    {
-      "id": "outside",
-      "label": "Outside (Meyer Green, the Oval…)",
-      "cardLabel": "Outside",
-      "group": "Around campus",
-      "neverBeen": false
-    },
-    {
-      "id": "dorm-lounge",
-      "label": "A dorm lounge",
-      "cardLabel": "Dorm Lounge",
-      "group": "Home",
-      "neverBeen": false
-    },
-    {
-      "id": "dorm-room",
-      "label": "My dorm room",
-      "cardLabel": "Dorm Room",
-      "group": "Home",
-      "neverBeen": false
+      "group": "Food spots"
     }
   ],
   "greekRow": [
@@ -485,310 +323,68 @@
       "cardLabel": "Sig Chi"
     }
   ],
-  "departments": [
+  "metHow": [
     {
-      "id": "anthro",
-      "label": "Anthropology",
-      "cardLabel": "Anthropology",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "ANTHRO"
+      "id": "dorm",
+      "label": "My dorm",
+      "cardLabel": "My dorm"
     },
     {
-      "id": "artstudi",
-      "label": "Art Studio",
-      "cardLabel": "Art Studio",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "ARTSTUDI"
+      "id": "class",
+      "label": "A class",
+      "cardLabel": "A class"
     },
     {
-      "id": "bio",
-      "label": "Biology",
-      "cardLabel": "Biology",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "BIO"
+      "id": "club-team",
+      "label": "A club or team",
+      "cardLabel": "A club or team"
     },
     {
-      "id": "chem",
-      "label": "Chemistry",
-      "cardLabel": "Chemistry",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "CHEM"
+      "id": "pre-frosh-chat",
+      "label": "Pre-frosh group chat",
+      "cardLabel": "Pre-frosh group chat"
     },
     {
-      "id": "chinlang",
-      "label": "Chinese Language",
-      "cardLabel": "Chinese Lang",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "CHINLANG"
+      "id": "party",
+      "label": "A party",
+      "cardLabel": "A party"
     },
     {
-      "id": "comm",
-      "label": "Communication",
-      "cardLabel": "Communication",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "COMM"
+      "id": "mutuals",
+      "label": "Through other friends",
+      "cardLabel": "Through other friends"
     },
     {
-      "id": "econ",
-      "label": "Economics",
-      "cardLabel": "Economics",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "ECON"
+      "id": "pure-chance",
+      "label": "Pure chance",
+      "cardLabel": "Pure chance"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "band-run",
+      "label": "Band Run (NSO)",
+      "cardLabel": "Band Run"
     },
     {
-      "id": "english",
-      "label": "English",
-      "cardLabel": "English",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "ENGLISH"
+      "id": "mausoleum-party",
+      "label": "Mausoleum Party",
+      "cardLabel": "Mausoleum Party"
     },
     {
-      "id": "history",
-      "label": "History",
-      "cardLabel": "History",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "HISTORY"
+      "id": "gaieties",
+      "label": "Gaieties",
+      "cardLabel": "Gaieties"
     },
     {
-      "id": "humbio",
-      "label": "Human Biology",
-      "cardLabel": "Human Biology",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "HUMBIO"
+      "id": "big-game",
+      "label": "Big Game",
+      "cardLabel": "Big Game"
     },
     {
-      "id": "intnlrel",
-      "label": "International Relations",
-      "cardLabel": "Intl Relations",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "INTNLREL"
-    },
-    {
-      "id": "linguist",
-      "label": "Linguistics",
-      "cardLabel": "Linguistics",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "LINGUIST"
-    },
-    {
-      "id": "math",
-      "label": "Mathematics",
-      "cardLabel": "Math",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "MATH"
-    },
-    {
-      "id": "music",
-      "label": "Music",
-      "cardLabel": "Music",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "MUSIC"
-    },
-    {
-      "id": "phil",
-      "label": "Philosophy",
-      "cardLabel": "Philosophy",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "PHIL"
-    },
-    {
-      "id": "physics",
-      "label": "Physics",
-      "cardLabel": "Physics",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "PHYSICS"
-    },
-    {
-      "id": "polisci",
-      "label": "Political Science",
-      "cardLabel": "Political Sci",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "POLISCI"
-    },
-    {
-      "id": "psych",
-      "label": "Psychology",
-      "cardLabel": "Psychology",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "PSYCH"
-    },
-    {
-      "id": "publpol",
-      "label": "Public Policy",
-      "cardLabel": "Public Policy",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "PUBLPOL"
-    },
-    {
-      "id": "soc",
-      "label": "Sociology",
-      "cardLabel": "Sociology",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "SOC"
-    },
-    {
-      "id": "spanlang",
-      "label": "Spanish Language",
-      "cardLabel": "Spanish Lang",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "SPANLANG"
-    },
-    {
-      "id": "stats",
-      "label": "Statistics",
-      "cardLabel": "Statistics",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "STATS"
-    },
-    {
-      "id": "symsys",
-      "label": "Symbolic Systems",
-      "cardLabel": "Symbolic Systems",
-      "group": "Humanities & Sciences",
-      "school": "School of Humanities & Sciences",
-      "code": "SYMSYS"
-    },
-    {
-      "id": "aa",
-      "label": "Aeronautics & Astronautics",
-      "cardLabel": "Aero/Astro",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "AA"
-    },
-    {
-      "id": "bioe",
-      "label": "Bioengineering",
-      "cardLabel": "Bioengineering",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "BIOE"
-    },
-    {
-      "id": "chemeng",
-      "label": "Chemical Engineering",
-      "cardLabel": "Chemical Eng",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "CHEMENG"
-    },
-    {
-      "id": "cee",
-      "label": "Civil & Environmental Engineering",
-      "cardLabel": "Civil & Env Eng",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "CEE"
-    },
-    {
-      "id": "cs",
-      "label": "Computer Science",
-      "cardLabel": "Computer Science",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "CS"
-    },
-    {
-      "id": "design",
-      "label": "Design",
-      "cardLabel": "Design",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "DESIGN"
-    },
-    {
-      "id": "ee",
-      "label": "Electrical Engineering",
-      "cardLabel": "Electrical Eng",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "EE"
-    },
-    {
-      "id": "engr",
-      "label": "Engineering",
-      "cardLabel": "Engineering",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "ENGR"
-    },
-    {
-      "id": "mse",
-      "label": "Management Science & Engineering",
-      "cardLabel": "MS&E",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "MS&E"
-    },
-    {
-      "id": "me",
-      "label": "Mechanical Engineering",
-      "cardLabel": "Mechanical Eng",
-      "group": "Engineering",
-      "school": "School of Engineering",
-      "code": "ME"
-    },
-    {
-      "id": "earthsys",
-      "label": "Earth Systems",
-      "cardLabel": "Earth Systems",
-      "group": "Sustainability",
-      "school": "Doerr School of Sustainability",
-      "code": "EARTHSYS"
-    },
-    {
-      "id": "college",
-      "label": "COLLEGE",
-      "cardLabel": "COLLEGE",
-      "group": "Undergraduate Education",
-      "school": "Office of Vice Provost for Undergraduate Education",
-      "code": "COLLEGE"
-    },
-    {
-      "id": "pwr",
-      "label": "Program in Writing & Rhetoric",
-      "cardLabel": "PWR",
-      "group": "Undergraduate Education",
-      "school": "Office of Vice Provost for Undergraduate Education",
-      "code": "PWR"
-    },
-    {
-      "id": "sle",
-      "label": "SLE",
-      "cardLabel": "SLE",
-      "group": "Undergraduate Education",
-      "school": "Office of Vice Provost for Undergraduate Education",
-      "code": "SLE"
-    },
-    {
-      "id": "athletic",
-      "label": "Athletics & Club Sports",
-      "cardLabel": "Athletics",
-      "group": "Athletics & PE",
-      "school": "Department of Athletics, Physical Education and Recreation",
-      "code": "ATHLETIC"
+      "id": "fountain-hopping",
+      "label": "Fountain hopping",
+      "cardLabel": "Fountain hopping"
     }
   ]
 }

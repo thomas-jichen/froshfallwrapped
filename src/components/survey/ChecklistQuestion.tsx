@@ -98,7 +98,9 @@ export function ChecklistQuestion({
       <QuestionHead headline={q.headline} sub={q.sub}>
         <p className="mt-3 flex items-center gap-1 text-caption text-fg-2 tabular" aria-live="polite">
           <span>
-            {q.cardOfTotal ? `${v.tried.length} of ${options.length} tried` : `${v.tried.length} tried`}
+            {q.cardOfTotal
+              ? `${v.tried.length} of ${options.length} ${q.countWord ?? "tried"}`
+              : `${v.tried.length} ${q.countWord ?? "tried"}`}
           </span>
           {q.favorites > 0 ? (
             <>

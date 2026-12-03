@@ -8,21 +8,22 @@ import { CardView } from "@/components/card/CardView";
 
 /** Sample answers, used when the preview survey hasn't been taken in this tab. */
 const SAMPLE: Answers = {
-  dorm: "branner",
-  dormRating: "8",
-  diningHalls: { tried: ["arrillaga", "branner", "florence-moore", "lakeside", "stern", "wilbur"], favorites: ["arrillaga"] },
-  lateNight: { tried: ["arrillaga-nights", "the-axe-and-palm"], favorites: ["arrillaga-nights"] },
-  cafes: { tried: ["coupa-green-library", "coho-tresidder", "starbucks-tresidder"], favorites: ["coho-tresidder"] },
-  restaurants: { tried: ["kikka-sushi", "kali", "blend", "the-axe-and-palm"], favorites: ["kali"] },
-  studySpots: { tried: ["green-library", "lathrop-library", "engineering-quad", "dorm-room"], favorites: ["green-library"] },
-  greekRow: { tried: [], favorites: [] },
-  departments: { tried: ["cs", "math", "pwr"], favorites: ["cs"] },
-  lateNights: "6-15",
-  sfTrips: "1",
+  foundPeople: "sort-of",
+  friendFormed: "weeks-1-3",
+  metHow: { tried: ["dorm", "class"], favorites: [] },
   friendGroup: "3-4",
-  peopleKnown: "50-100",
   knownBy: "100-250",
   situationships: "1",
+  picks: { tried: ["wilbur", "lathrop", "kickback", "night-owl", "the-dish"], favorites: [] },
+  traditions: { tried: ["band-run", "big-game", "gaieties"], favorites: [] },
+  greekRow: { tried: ["sigma-nu"], favorites: [] },
+  lateNights: "6-15",
+  sfTrips: "1",
+  dorm: "branner",
+  diningHalls: { tried: ["arrillaga", "branner", "florence-moore", "lakeside", "stern", "wilbur"], favorites: ["wilbur"] },
+  eatElsewhere: { tried: ["coho-tresidder", "ume-tea", "kali", "blend", "the-axe-and-palm"], favorites: ["kali"] },
+  quarterRating: "8",
+  outsideCircle: "trying",
 };
 
 const noop = () => () => {};

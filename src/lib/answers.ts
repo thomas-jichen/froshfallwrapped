@@ -3,6 +3,7 @@ import {
   questionById,
   questions,
   type ChecklistQuestion,
+  type PairsQuestion,
   type Question,
   type SliderQuestion,
 } from "@config/survey";
@@ -52,6 +53,18 @@ function validateChecklist(q: ChecklistQuestion, value: unknown): ChecklistAnswe
   return { tried, favorites, other };
 }
 
+/** At most one side of each pair; unknown ids are dropped. */
+function validatePairs(q: PairsQuestion, value: unknown): ChecklistAnswer {
+  const parsed = z.object({ tried: idList, favorites: idList.max(0).optional(), other: z.null().optional() }).strict().parse(value);
+  const picked = new Set(parsed.tried);
+  const tried: string[] = [];
+  for (const pair of q.pairs) {
+    const pick = pair.options.find((o) => picked.has(o.id));
+    if (pick) tried.push(pick.id);
+  }
+  return { tried, favorites: [] };
+}
+
 /** Validates one answer against config. Throws on anything malformed. */
 export function validateAnswer(questionId: string, value: unknown): AnswerValue {
   const q = questionById(questionId);
@@ -69,8 +82,15 @@ export function validateAnswer(questionId: string, value: unknown): AnswerValue 
       if (!bucketIds(q).has(id)) throw new Error("Unknown bucket");
       return id;
     }
+    case "choice": {
+      const id = z.string().parse(value);
+      if (!q.choices.some((c) => c.id === id)) throw new Error("Unknown choice");
+      return id;
+    }
     case "checklist":
       return validateChecklist(q, value);
+    case "pairs":
+      return validatePairs(q, value);
   }
 }
 
