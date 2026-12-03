@@ -361,7 +361,6 @@ export const copy = {
   },
   welcome: {
     headline: "Quick check",
-    sub: "This survey is for first-years only.",
     checkbox: "I'm a first-year (Class of 2030)",
     button: "Start the survey",
   },

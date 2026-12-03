@@ -24,7 +24,6 @@ export function WelcomeForm({ copy, preview = false }: { copy: typeof Copy.welco
       >
         <div className="flex flex-1 flex-col justify-center px-6 pb-12">
           <h1 className="text-h1 text-balance">{copy.headline}</h1>
-          <p className="mt-2 text-body text-fg-2">{copy.sub}</p>
           <label className="mt-8 flex min-h-11 cursor-pointer items-center gap-4">
             <input
               type="checkbox"
