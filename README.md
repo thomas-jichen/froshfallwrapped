@@ -88,3 +88,14 @@ The account picker is limited to `@stanford.edu` (the `hd` hint). The real check
 ## Day-one metrics
 
 `/admin` (only for emails listed in `ADMIN_EMAILS` and in `private.admins`) shows completion rate, shares per completer, referral chain depth, match opt-in rate, and completions per day. It shows counts only.
+
+To see who finished (for emailing people their Wrapped), run this in the Supabase SQL Editor. It runs as the database owner, so it sees everyone; never put it in the app.
+
+```sql
+select u.raw_user_meta_data ->> 'full_name' as name, u.email, r.submitted_at, p.match_opt_in
+  from public.responses r
+  join public.participants p on p.pid = r.pid
+  join auth.users u on u.id = p.user_id
+ where r.submitted_at is not null
+ order by r.submitted_at;
+```

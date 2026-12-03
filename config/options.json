@@ -193,104 +193,6 @@
       "cardLabel": "Wilbur"
     }
   ],
-  "eatElsewhere": [
-    {
-      "id": "coupa-green-library",
-      "label": "Coupa (Green Library)",
-      "cardLabel": "Coupa Green",
-      "group": "Cafes"
-    },
-    {
-      "id": "coupa-y2e2",
-      "label": "Coupa (Y2E2)",
-      "cardLabel": "Coupa Y2E2",
-      "group": "Cafes"
-    },
-    {
-      "id": "coho-tresidder",
-      "label": "CoHo (Tresidder)",
-      "cardLabel": "CoHo",
-      "group": "Cafes"
-    },
-    {
-      "id": "starbucks-tresidder",
-      "label": "Starbucks (Tresidder)",
-      "cardLabel": "Starbucks",
-      "group": "Cafes"
-    },
-    {
-      "id": "forbes-family-cafe",
-      "label": "Forbes Family Café (Huang)",
-      "cardLabel": "Forbes Café",
-      "group": "Cafes"
-    },
-    {
-      "id": "olives-cafe",
-      "label": "Olives (Wallenberg Hall)",
-      "cardLabel": "Olives",
-      "group": "Cafes"
-    },
-    {
-      "id": "ume-tea",
-      "label": "UMe Tea (TAP)",
-      "cardLabel": "UMe Tea",
-      "group": "Cafes"
-    },
-    {
-      "id": "on-call-cafe",
-      "label": "On Call Café (Old Union)",
-      "cardLabel": "On Call Café",
-      "group": "Cafes"
-    },
-    {
-      "id": "the-axe-and-palm",
-      "label": "The Axe & Palm (TAP, Old Union)",
-      "cardLabel": "TAP",
-      "group": "Food spots"
-    },
-    {
-      "id": "treehouse",
-      "label": "Treehouse (Tresidder)",
-      "cardLabel": "Treehouse",
-      "group": "Food spots"
-    },
-    {
-      "id": "kikka-sushi",
-      "label": "Kikka Sushi (Tresidder)",
-      "cardLabel": "Kikka Sushi",
-      "group": "Food spots"
-    },
-    {
-      "id": "panda-express-tresidder",
-      "label": "Panda Express (Tresidder)",
-      "cardLabel": "Panda Express",
-      "group": "Food spots"
-    },
-    {
-      "id": "sajj-tresidder",
-      "label": "SAJJ Mediterranean (Tresidder)",
-      "cardLabel": "SAJJ",
-      "group": "Food spots"
-    },
-    {
-      "id": "decadence",
-      "label": "Decadence (Tresidder)",
-      "cardLabel": "Decadence",
-      "group": "Food spots"
-    },
-    {
-      "id": "kali",
-      "label": "Kali",
-      "cardLabel": "Kali",
-      "group": "Food spots"
-    },
-    {
-      "id": "blend",
-      "label": "Blend",
-      "cardLabel": "Blend",
-      "group": "Food spots"
-    }
-  ],
   "greekRow": [
     {
       "id": "kappa-alpha-order",
@@ -327,32 +229,32 @@
     {
       "id": "dorm",
       "label": "My dorm",
-      "cardLabel": "My dorm"
+      "cardLabel": "Dorm"
     },
     {
       "id": "class",
       "label": "A class",
-      "cardLabel": "A class"
+      "cardLabel": "Class"
     },
     {
       "id": "club-team",
       "label": "A club or team",
-      "cardLabel": "A club or team"
+      "cardLabel": "Club/team"
     },
     {
       "id": "pre-frosh-chat",
       "label": "Pre-frosh group chat",
-      "cardLabel": "Pre-frosh group chat"
+      "cardLabel": "Pre-frosh chat"
     },
     {
       "id": "party",
       "label": "A party",
-      "cardLabel": "A party"
+      "cardLabel": "Party"
     },
     {
       "id": "mutuals",
       "label": "Through other friends",
-      "cardLabel": "Through other friends"
+      "cardLabel": "Mutuals"
     },
     {
       "id": "pure-chance",

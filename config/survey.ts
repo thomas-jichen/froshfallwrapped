@@ -7,7 +7,7 @@
  *  - Places live in config/options.json (same rule: ids are permanent).
  */
 
-export const configVersion = "2026-12-03.5";
+export const configVersion = "2026-12-03.6";
 
 export const dates = {
   /** Survey stops accepting answers (enforced server-side and in the database). */
@@ -46,13 +46,7 @@ export type Bucket = {
   cardLabel?: string;
 };
 
-export type OptionsKey =
-  | "dorms"
-  | "diningHalls"
-  | "eatElsewhere"
-  | "greekRow"
-  | "metHow"
-  | "traditions";
+export type OptionsKey = "dorms" | "diningHalls" | "greekRow" | "metHow" | "traditions";
 
 type Base = {
   id: string;
@@ -82,6 +76,8 @@ export type ChecklistQuestion = Base & {
   card: "place" | "row" | "hidden";
   /** Word after the live counter ("3 tried"). Defaults to "tried". */
   countWord?: string;
+  /** "list" shows the picked labels ("Dorm, Class") instead of a count. */
+  cardValue?: "count" | "list";
   /** Card shows "6 of 9" when true, "6 tried" when false. */
   cardOfTotal: boolean;
   /** Label for this category on the card. */
@@ -103,16 +99,12 @@ export type SliderQuestion = Base & {
 
 export type Choice = { id: string; label: string };
 
-/** A few stacked pills; pick one. Class-wide only, never on the card. */
+/** A few stacked pills; pick one. */
 export type ChoiceQuestion = Base & {
   type: "choice";
   choices: Choice[];
-};
-
-/** Quick this-or-that rows. Stored like a checklist: `tried` holds the picked side of each pair. */
-export type PairsQuestion = Base & {
-  type: "pairs";
-  pairs: { id: string; options: [Choice, Choice] }[];
+  /** Set to show the picked answer as a card row. Leave unset to keep it class-wide only. */
+  cardTitle?: string;
 };
 
 export type OptInQuestion = Base & {
@@ -121,9 +113,9 @@ export type OptInQuestion = Base & {
   disclosure: string;
 };
 
-export type Question = SingleQuestion | ChecklistQuestion | SliderQuestion | ChoiceQuestion | PairsQuestion | OptInQuestion;
+export type Question = SingleQuestion | ChecklistQuestion | SliderQuestion | ChoiceQuestion | OptInQuestion;
 
-export type SectionId = "friends" | "picks" | "out" | "campus" | "wrap";
+export type SectionId = "friends" | "out" | "campus" | "wrap";
 
 export type ShapeVariant = "arch" | "diagonal" | "corner" | "rise";
 
@@ -133,18 +125,17 @@ export type Section = { id: SectionId; label: string; shape: ShapeVariant; flip?
 
 export const sections: Section[] = [
   { id: "friends", label: "Friends", shape: "rise" },
-  { id: "picks", label: "This or that", shape: "corner" },
   { id: "out", label: "Going out", shape: "arch" },
   { id: "campus", label: "Campus", shape: "diagonal" },
   { id: "wrap", label: "Wrap-up", shape: "corner", flip: true },
-]
+];
 
 /* -------------------------------------------------------------- questions */
 
 const tenScale: Bucket[] = Array.from({ length: 10 }, (_, i) => ({
   id: String(i + 1),
   label: String(i + 1),
-  cardLabel: `${i + 1}/10 quarter`,
+  cardLabel: `${i + 1}/10`,
 }));
 
 /** Same five buckets for both "people" sliders; `card` phrases each one for the card. */
@@ -176,6 +167,7 @@ export const questions: Question[] = [
     section: "friends",
     type: "choice",
     headline: "When did your friend group form?",
+    cardTitle: "Friend group formed",
     choices: [
       { id: "nso", label: "NSO week" },
       { id: "weeks-1-3", label: "Weeks 1–3" },
@@ -190,9 +182,10 @@ export const questions: Question[] = [
     optionsKey: "metHow",
     favorites: 0,
     countWord: "picked",
-    card: "hidden",
+    card: "row",
+    cardValue: "list",
     cardOfTotal: false,
-    cardTitle: "Met friends through",
+    cardTitle: "Met them through",
     headline: "How did you meet your core friends?",
     sub: "Pick all that apply.",
   },
@@ -232,21 +225,6 @@ export const questions: Question[] = [
       { id: "3+", label: "3+", cardLabel: "3+ situationships" },
     ],
   },
-  // This or that
-  {
-    id: "picks",
-    section: "picks",
-    type: "pairs",
-    headline: "This or that",
-    sub: "Quick taps. Skip any you can't pick.",
-    pairs: [
-      { id: "dining", options: [{ id: "arrillaga", label: "Arrillaga" }, { id: "wilbur", label: "Wilbur" }] },
-      { id: "library", options: [{ id: "green", label: "Green" }, { id: "lathrop", label: "Lathrop" }] },
-      { id: "night", options: [{ id: "kickback", label: "Kickback" }, { id: "party", label: "Party" }] },
-      { id: "clock", options: [{ id: "early-bird", label: "Early bird" }, { id: "night-owl", label: "Night owl" }] },
-      { id: "outdoors", options: [{ id: "lake-lag", label: "Lake Lag" }, { id: "the-dish", label: "The Dish" }] },
-    ],
-  },
   // Going out
   {
     id: "traditions",
@@ -274,21 +252,6 @@ export const questions: Question[] = [
     cardTitle: "Frats",
     headline: "Which frats have you been to?",
     sub: "Star up to 2 favorites.",
-  },
-  {
-    id: "lateNights",
-    section: "out",
-    type: "slider",
-    headline: "How many nights did you stay up past 1am?",
-    sub: "This quarter.",
-    onCard: 1,
-    buckets: [
-      { id: "0", label: "0", cardLabel: "No nights past 1am" },
-      { id: "1-5", label: "1–5", cardLabel: "1–5 nights past 1am" },
-      { id: "6-15", label: "6–15", cardLabel: "6–15 nights past 1am" },
-      { id: "16-30", label: "16–30", cardLabel: "16–30 nights past 1am" },
-      { id: "most", label: "Most nights", cardLabel: "Most nights past 1am" },
-    ],
   },
   {
     id: "sfTrips",
@@ -320,28 +283,13 @@ export const questions: Question[] = [
     section: "campus",
     type: "checklist",
     optionsKey: "diningHalls",
-    favorites: 2,
-    other: true,
+    favorites: 1,
     card: "place",
     cardOfTotal: true,
     cardTitle: "Dining halls",
     neverBeen: true,
     headline: "Which dining halls have you eaten at?",
-    sub: "Tap every one you've tried. Star up to 2 favorites.",
-  },
-  {
-    id: "eatElsewhere",
-    section: "campus",
-    type: "checklist",
-    optionsKey: "eatElsewhere",
-    favorites: 3,
-    other: true,
-    card: "place",
-    cardOfTotal: false,
-    cardTitle: "Cafes & spots",
-    neverBeen: true,
-    headline: "Where else do you eat on campus?",
-    sub: "Cafes and spots off the meal plan. Star up to 3.",
+    sub: "Star your favorite.",
   },
   // Wrap-up
   {
@@ -350,19 +298,7 @@ export const questions: Question[] = [
     type: "slider",
     headline: "Rate your quarter.",
     sub: "1 is rough. 10 is the best quarter of your life.",
-    onCard: 3,
     buckets: tenScale,
-  },
-  {
-    id: "outsideCircle",
-    section: "wrap",
-    type: "choice",
-    headline: "Made a friend outside your usual circle this quarter?",
-    choices: [
-      { id: "yes", label: "Yes" },
-      { id: "trying", label: "Trying" },
-      { id: "not-yet", label: "Not yet" },
-    ],
   },
   {
     id: "match",
@@ -419,8 +355,9 @@ export const copy = {
     eyebrow: "Frosh Fall Wrapped",
     title: "this fall",
     heroCaption: "places tried",
+    ratingCaption: "out of 10",
+    ratingTitle: "my fall quarter",
     neverBeen: "Never been",
-    picks: "This or that",
     numbers: "Numbers",
     social: "Friends",
     addTitle: "Add to your card",

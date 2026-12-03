@@ -62,7 +62,7 @@ export function CardLayout({
 
         <div style={{ display: "flex", alignItems: "flex-end", marginTop: px(12) }}>
           <div style={{ display: "flex", fontSize: px(80), fontWeight: 800, letterSpacing: "-0.04em", lineHeight: 1 }}>
-            {String(model.hero)}
+            {model.hero}
           </div>
           <div style={{ display: "flex", flexDirection: "column", marginLeft: px(12), marginBottom: px(12) }}>
             <div style={{ display: "flex", ...title, fontWeight: 800 }}>{model.heroCaption}</div>
@@ -89,15 +89,8 @@ export function CardLayout({
           ))}
         </div>
 
-        {model.picks.length ? (
-          <div style={{ display: "flex", flexDirection: "column", marginTop: px(24) }}>
-            <div style={{ display: "flex", ...caption }}>{copy.card.picks}</div>
-            <div style={{ display: "flex", ...title, marginTop: px(2) }}>{model.picks.join(" · ")}</div>
-          </div>
-        ) : null}
-
         {model.neverBeen.length ? (
-          <div style={{ display: "flex", flexDirection: "column", marginTop: px(model.picks.length ? 16 : 24) }}>
+          <div style={{ display: "flex", flexDirection: "column", marginTop: px(24) }}>
             <div style={{ display: "flex", ...caption }}>{copy.card.neverBeen}</div>
             <div style={{ display: "flex", ...title, marginTop: px(2) }}>{model.neverBeen.join(" · ")}</div>
           </div>

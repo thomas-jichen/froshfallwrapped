@@ -14,16 +14,12 @@ const SAMPLE: Answers = {
   friendGroup: "3-4",
   knownBy: "100-250",
   situationships: "1",
-  picks: { tried: ["wilbur", "lathrop", "kickback", "night-owl", "the-dish"], favorites: [] },
   traditions: { tried: ["band-run", "big-game", "gaieties"], favorites: [] },
   greekRow: { tried: ["sigma-nu"], favorites: [] },
-  lateNights: "6-15",
   sfTrips: "1",
   dorm: "branner",
   diningHalls: { tried: ["arrillaga", "branner", "florence-moore", "lakeside", "stern", "wilbur"], favorites: ["wilbur"] },
-  eatElsewhere: { tried: ["coho-tresidder", "ume-tea", "kali", "blend", "the-axe-and-palm"], favorites: ["kali"] },
   quarterRating: "8",
-  outsideCircle: "trying",
 };
 
 const noop = () => () => {};
