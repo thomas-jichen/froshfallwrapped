@@ -7,7 +7,7 @@
  *  - Places live in config/options.json (same rule: ids are permanent).
  */
 
-export const configVersion = "2026-12-03.3";
+export const configVersion = "2026-12-03.4";
 
 export const dates = {
   /** Survey stops accepting answers (enforced server-side and in the database). */
@@ -129,13 +129,15 @@ const tenScale: Bucket[] = Array.from({ length: 10 }, (_, i) => ({
   cardLabel: `${i + 1}/10`,
 }));
 
-const peopleScale: Bucket[] = [
-  { id: "lt25", label: "Under 25" },
-  { id: "25-50", label: "25–50" },
-  { id: "50-100", label: "50–100" },
-  { id: "100-250", label: "100–250" },
-  { id: "250+", label: "250+" },
-];
+/** Same five buckets for both "people" sliders; `card` phrases each one for the card. */
+const peopleScale = (card: (range: string) => string): Bucket[] =>
+  [
+    ["lt25", "Under 25", "under 25"],
+    ["25-50", "25–50", "25–50"],
+    ["50-100", "50–100", "50–100"],
+    ["100-250", "100–250", "100–250"],
+    ["250+", "250+", "250+"],
+  ].map(([id, label, range]) => ({ id, label, cardLabel: card(range) }));
 
 export const questions: Question[] = [
   // Friends
@@ -145,11 +147,11 @@ export const questions: Question[] = [
     type: "slider",
     headline: "How many people do you consider your core friends?",
     buckets: [
-      { id: "1-2", label: "1–2" },
-      { id: "3-4", label: "3–4" },
-      { id: "5-6", label: "5–6" },
-      { id: "7-10", label: "7–10" },
-      { id: "10+", label: "10+" },
+      { id: "1-2", label: "1–2", cardLabel: "1–2 core friends" },
+      { id: "3-4", label: "3–4", cardLabel: "3–4 core friends" },
+      { id: "5-6", label: "5–6", cardLabel: "5–6 core friends" },
+      { id: "7-10", label: "7–10", cardLabel: "7–10 core friends" },
+      { id: "10+", label: "10+", cardLabel: "10+ core friends" },
     ],
   },
   {
@@ -158,7 +160,7 @@ export const questions: Question[] = [
     type: "slider",
     headline: "How many frosh do you actually know?",
     sub: "Real conversations, not just Insta mutuals.",
-    buckets: peopleScale,
+    buckets: peopleScale((r) => `Knows ${r} frosh`),
   },
   {
     id: "knownBy",
@@ -166,7 +168,7 @@ export const questions: Question[] = [
     type: "slider",
     headline: "How many people do you kind of know, or know of you?",
     sub: "The Insta-mutuals tier.",
-    buckets: peopleScale,
+    buckets: peopleScale((r) => `Known by ${r}`),
     outsideBucket: { id: "unknown", label: "No idea" },
   },
   {
@@ -175,12 +177,12 @@ export const questions: Question[] = [
     type: "slider",
     sensitive: true,
     headline: "Situationships this quarter?",
-    sub: "This one stays in the vault. Never on your card, just one tally in a class-wide total.",
+    sub: "This one stays in the vault. Off your card unless you add it yourself; otherwise it's just one tally in a class-wide total.",
     buckets: [
-      { id: "0", label: "0" },
-      { id: "1", label: "1" },
-      { id: "2", label: "2" },
-      { id: "3+", label: "3+" },
+      { id: "0", label: "0", cardLabel: "No situationships" },
+      { id: "1", label: "1", cardLabel: "1 situationship" },
+      { id: "2", label: "2", cardLabel: "2 situationships" },
+      { id: "3+", label: "3+", cardLabel: "3+ situationships" },
     ],
   },
   // Going out
@@ -359,11 +361,6 @@ export const copy = {
     notConfigured: "Sign-in isn't set up on this copy yet.",
     finishing: "Signing you in",
   },
-  welcome: {
-    headline: "Quick check",
-    checkbox: "I'm a first-year (Class of 2030)",
-    button: "Start the survey",
-  },
   survey: {
     skip: "Skip",
     next: "Next",
@@ -386,6 +383,12 @@ export const copy = {
     heroCaption: "places tried",
     neverBeen: "Never been",
     numbers: "Numbers",
+    social: "Friends",
+    addTitle: "Add to your card",
+    addFriends: "Friend numbers",
+    addFriendsHelp: "Core friends, frosh you know, who knows you",
+    addSituationships: "Situationships",
+    addSituationshipsHelp: "Off unless you turn it on",
     footerLeft: "Full Wrapped over break",
     download: "Download",
     share: "Share card",
@@ -408,10 +411,10 @@ export const copy = {
   },
   goal: {
     title: "Get us to 500",
-    body: "Yes, that 500. Once 500 frosh are in, we release the class distribution. Real data this time, not vibes.",
+    body: "Yes, that 500. Once 500 frosh are in, we release the class distribution. Real data, not vibes. Please get the satire this time.",
     count: (n: number, target: number) => `${n.toLocaleString("en-US")} of ${target}`,
     caption: "frosh are in",
-    reached: "We hit 500. Poetic, honestly. The class distribution is on its way.",
+    reached: "We hit 500. Poetic, honestly. The class distribution is on its way. Please get the satire this time.",
   },
   done: {
     headline: "That's your quarter.",

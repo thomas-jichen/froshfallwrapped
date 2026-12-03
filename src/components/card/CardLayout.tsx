@@ -102,6 +102,13 @@ export function CardLayout({
           </div>
         ) : null}
 
+        {model.social.length ? (
+          <div style={{ display: "flex", flexDirection: "column", marginTop: px(16) }}>
+            <div style={{ display: "flex", ...caption }}>{copy.card.social}</div>
+            <div style={{ display: "flex", ...title, fontWeight: 700, marginTop: px(2) }}>{model.social.join(" · ")}</div>
+          </div>
+        ) : null}
+
         <div style={{ display: "flex", flex: 1 }} />
 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", ...micro }}>

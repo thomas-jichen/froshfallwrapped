@@ -4,7 +4,6 @@ import { isClosed, site } from "@config/survey";
 import { requireUser } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { getParticipant, getResponse } from "@/lib/participant";
-import { buildCard } from "@/lib/card";
 import { cardShapesDataUri } from "@/lib/card-shapes";
 import { CardView } from "@/components/card/CardView";
 
@@ -26,7 +25,8 @@ export default async function CardPage() {
 
   return (
     <CardView
-      model={buildCard(response?.answers ?? {}, participant.pid)}
+      answers={response?.answers ?? {}}
+      seed={participant.pid}
       shapesSrc={cardShapesDataUri(participant.pid)}
       shareUrl={`${site.url.replace(/\/$/, "")}/r/${participant.referral_code}`}
       referralCount={typeof count === "number" ? count : 0}

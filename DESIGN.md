@@ -99,5 +99,6 @@ Usage rules:
   - Eyebrow, then the hero ("N places tried this fall").
   - Up to 8 category rows: dorm, dining, study, classes first.
   - "Never been" (2 places, seeded per person), then the numbers line.
+  - Optional "Friends" line (friend numbers, situationships), shown only when the person turns it on under the card. Both are off by default, and the card drops to 6 rows to make room.
   - Footer: "Full Wrapped over break" and the site host.
-- **Rules:** only your own answers. No comparisons with anyone. Sensitive questions are never on the card, even if config says otherwise.
+- **Rules:** only your own answers. No comparisons with anyone. Sensitive questions only reach the card through the person's own toggle, never through config.

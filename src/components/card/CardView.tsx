@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { copy } from "@config/survey";
-import type { CardModel } from "@/lib/card";
+import { availableExtras, buildCard, showToQuery, SHOW_NONE, type CardModel, type CardShow } from "@/lib/card";
+import { CheckDisc } from "@/components/CheckDisc";
 import type { Answers } from "@/lib/answers";
 import { CardLayout } from "./CardLayout";
 import { Sheet } from "@/components/Sheet";
@@ -18,15 +19,16 @@ const FILE_NAME = "frosh-fall-wrapped.png";
 
 type ImageState = { status: "loading" } | { status: "ready"; file: File; url: string } | { status: "error" };
 
-async function fetchCardImage(previewAnswers?: Answers): Promise<ImageState> {
+async function fetchCardImage(show: CardShow, previewAnswers?: Answers): Promise<ImageState> {
   try {
+    const query = showToQuery(show);
     const res = previewAnswers
       ? await fetch("/dev/card-image", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify(previewAnswers),
+          body: JSON.stringify({ answers: previewAnswers, show }),
         })
-      : await fetch("/api/card", { cache: "no-store" });
+      : await fetch(`/api/card${query ? `?${query}` : ""}`, { cache: "no-store" });
     if (!res.ok) throw new Error(String(res.status));
     const blob = await res.blob();
     return { status: "ready", file: new File([blob], FILE_NAME, { type: "image/png" }), url: URL.createObjectURL(blob) };
@@ -51,7 +53,12 @@ function ScaledCard({ model, shapesSrc }: { model: CardModel; shapesSrc: string 
       ref={box}
       className="relative aspect-[9/16] w-full overflow-hidden rounded-frame bg-bg"
       role="img"
-      aria-label={`${model.title}: ${model.hero} ${model.heroCaption}. ${model.rows.map((r) => `${r.title}: ${r.value}${r.detail ? `, ${r.detail}` : ""}`).join(". ")}`}
+      aria-label={[
+        `${model.title}: ${model.hero} ${model.heroCaption}`,
+        ...model.rows.map((r) => `${r.title}: ${r.value}${r.detail ? `, ${r.detail}` : ""}`),
+        ...model.numbers,
+        ...model.social,
+      ].join(". ")}
     >
       {scale === 0 ? <div className="skeleton absolute inset-0" /> : null}
       <div
@@ -65,8 +72,28 @@ function ScaledCard({ model, shapesSrc }: { model: CardModel; shapesSrc: string 
   );
 }
 
+/** A tap-anywhere row with the survey's check disc. */
+function ToggleRow({ on, onChange, label, help }: { on: boolean; onChange: (on: boolean) => void; label: string; help: string }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      onClick={() => onChange(!on)}
+      className="flex min-h-14 w-full items-center gap-4 py-2 text-left active:opacity-60"
+    >
+      <CheckDisc on={on} />
+      <span className="flex min-w-0 flex-col">
+        <span className="text-title">{label}</span>
+        <span className="text-caption text-fg-2">{help}</span>
+      </span>
+    </button>
+  );
+}
+
 export function CardView({
-  model,
+  answers,
+  seed,
   shapesSrc,
   shareUrl,
   referralCount,
@@ -74,7 +101,9 @@ export function CardView({
   canEdit,
   previewAnswers,
 }: {
-  model: CardModel;
+  /** The person's own answers; the card is built from these in the browser so toggles update live. */
+  answers: Answers;
+  seed: string;
   shapesSrc: string;
   shareUrl: string;
   referralCount: number;
@@ -94,17 +123,26 @@ export function CardView({
   const [deleteError, setDeleteError] = useState<string | null>(null);
 
   const [attempt, setAttempt] = useState(0);
+  const [show, setShow] = useState<CardShow>(SHOW_NONE);
+  const extras = useMemo(() => availableExtras(answers), [answers]);
+  const model = useMemo(() => buildCard(answers, seed, show), [answers, seed, show]);
+
+  function toggle(key: keyof CardShow, on: boolean) {
+    setShow((s) => ({ ...s, [key]: on }));
+    // The old PNG no longer matches; block Share/Download until the new one arrives.
+    setImage({ status: "loading" });
+  }
 
   // Fetch the PNG up front: iOS only allows navigator.share({files}) inside the tap itself.
   useEffect(() => {
     let alive = true;
-    fetchCardImage(previewAnswers).then((next) => {
+    fetchCardImage(show, previewAnswers).then((next) => {
       if (alive) setImage(next);
     });
     return () => {
       alive = false;
     };
-  }, [previewAnswers, attempt]);
+  }, [show, previewAnswers, attempt]);
 
   useEffect(() => () => {
     if (image.status === "ready") URL.revokeObjectURL(image.url);
@@ -237,6 +275,30 @@ export function CardView({
                 {copy.card.retry}
               </button>
             </p>
+          ) : null}
+
+          {extras.friends || extras.situationships ? (
+            <fieldset className="mt-8">
+              <legend className="text-micro text-fg-2 uppercase">{copy.card.addTitle}</legend>
+              <div className="mt-2">
+                {extras.friends ? (
+                  <ToggleRow
+                    on={show.friends}
+                    onChange={(on) => toggle("friends", on)}
+                    label={copy.card.addFriends}
+                    help={copy.card.addFriendsHelp}
+                  />
+                ) : null}
+                {extras.situationships ? (
+                  <ToggleRow
+                    on={show.situationships}
+                    onChange={(on) => toggle("situationships", on)}
+                    label={copy.card.addSituationships}
+                    help={copy.card.addSituationshipsHelp}
+                  />
+                ) : null}
+              </div>
+            </fieldset>
           ) : null}
         </div>
 

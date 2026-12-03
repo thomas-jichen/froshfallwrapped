@@ -14,7 +14,7 @@ npm install
 npm run dev            # http://localhost:3000
 ```
 
-Without Supabase keys you can still click through everything. On `/login`, tap **Skip sign-in (dev only)**, which takes you through welcome → survey → card with nothing saved. The design-preview routes are `/dev/welcome`, `/dev/survey` and `/dev/card`. They exist only under `next dev`, and production builds return 404.
+Without Supabase keys you can still click through everything. On `/login`, tap **Skip sign-in (dev only)**, which takes you through survey → card with nothing saved. The design-preview routes are `/dev/survey` and `/dev/card`. They exist only under `next dev`, and production builds return 404.
 
 ## Where things live
 
@@ -80,7 +80,7 @@ The account picker is limited to `@stanford.edu` (the `hd` hint). The real check
 - **Sign-in:** Stanford Google only. The database hook and RLS both check the email.
 - **Your rows only:** each student can read and write only their own rows (RLS plus column grants). No endpoint returns anyone else's data.
 - **What's shared:** referral counts are only ever your own. The public number is the class total of finished surveys.
-- **Situationships:** that answer never appears on the card.
+- **Situationships and friend numbers:** off the card unless the student turns them on under their own card. The toggle isn't saved; it only changes the image they're about to share.
 - **Delete my data** removes the login, and the database cascades every row. Raw answers are purged after winter quarter.
 - **The secret key** can't read survey tables. Its only use is deleting a login.
 - **No third-party scripts or trackers.** A strict CSP is set per request.

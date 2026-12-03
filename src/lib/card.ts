@@ -12,9 +12,40 @@ import { seededShuffle } from "@/lib/rng";
 
 export type CardRow = { title: string; value: string; detail?: string };
 
-/** The card fits 8 rows. When more categories have answers, keep these first. */
+/** The card fits 8 rows (6 when the friends line is on). When more categories have answers, keep these first. */
 const MAX_ROWS = 8;
-const ROW_PRIORITY = ["dorm", "diningHalls", "studySpots", "departments", "cafes", "lateNight", "restaurants", "greekRow"];
+const ROW_PRIORITY = ["dorm", "diningHalls", "studySpots", "greekRow", "restaurants", "cafes", "departments", "lateNight"];
+
+/** Opt-in extras. Both default off; only the person themself can turn them on, per render. */
+export type CardShow = { friends: boolean; situationships: boolean };
+export const SHOW_NONE: CardShow = { friends: false, situationships: false };
+
+const FRIEND_IDS = ["friendGroup", "peopleKnown", "knownBy"] as const;
+
+function sliderCardLabel(answers: Answers, id: string): string | undefined {
+  const q = questionById(id);
+  if (q?.type !== "slider") return undefined;
+  return q.buckets.find((b) => b.id === answers[id])?.cardLabel;
+}
+
+/** Which extras this person has answers for (so we only offer toggles that would show something). */
+export function availableExtras(answers: Answers): CardShow {
+  return {
+    friends: FRIEND_IDS.some((id) => sliderCardLabel(answers, id)),
+    situationships: Boolean(sliderCardLabel(answers, "situationships")),
+  };
+}
+
+export function showFromParams(params: URLSearchParams): CardShow {
+  return { friends: params.get("friends") === "1", situationships: params.get("sit") === "1" };
+}
+
+export function showToQuery(show: CardShow): string {
+  const q = new URLSearchParams();
+  if (show.friends) q.set("friends", "1");
+  if (show.situationships) q.set("sit", "1");
+  return q.toString();
+}
 
 export type CardModel = {
   eyebrow: string;
@@ -24,6 +55,8 @@ export type CardModel = {
   rows: CardRow[];
   neverBeen: string[];
   numbers: string[];
+  /** Friend numbers and situationships, only when the person turned them on. */
+  social: string[];
   footerLeft: string;
   footerRight: string;
 };
@@ -31,9 +64,10 @@ export type CardModel = {
 /**
  * Builds the card from the person's own answers and the option lists only.
  * Allowlist by construction: checklist questions, the dorm, and sliders that set `onCard`.
- * Sensitive questions are excluded even if someone adds `onCard` to them by mistake.
+ * Sensitive questions are excluded even if someone adds `onCard` to them by mistake; the only
+ * way situationships reach the card is the person's own toggle (`show.situationships`).
  */
-export function buildCard(answers: Answers, seed: string): CardModel {
+export function buildCard(answers: Answers, seed: string, show: CardShow = SHOW_NONE): CardModel {
   const rows: (CardRow & { key: string })[] = [];
 
   const dormQ = questionById("dorm");
@@ -78,8 +112,18 @@ export function buildCard(answers: Answers, seed: string): CardModel {
     .map((q) => q.buckets.find((b) => b.id === answers[q.id])?.cardLabel)
     .filter((s): s is string => Boolean(s));
 
+  const social: string[] = [];
+  if (show.friends) for (const id of FRIEND_IDS) {
+    const l = sliderCardLabel(answers, id);
+    if (l) social.push(l);
+  }
+  if (show.situationships) {
+    const l = sliderCardLabel(answers, "situationships");
+    if (l) social.push(l);
+  }
+
   const rank = (k: string) => (ROW_PRIORITY.indexOf(k) + 1 || 99);
-  const keep = new Set([...rows].sort((x, y) => rank(x.key) - rank(y.key)).slice(0, MAX_ROWS).map((r) => r.key));
+  const keep = new Set([...rows].sort((x, y) => rank(x.key) - rank(y.key)).slice(0, social.length ? MAX_ROWS - 2 : MAX_ROWS).map((r) => r.key));
   const shown: CardRow[] = rows
     .filter((r) => keep.has(r.key))
     .map(({ title, value, detail }) => (detail ? { title, value, detail } : { title, value }));
@@ -99,6 +143,7 @@ export function buildCard(answers: Answers, seed: string): CardModel {
     rows: shown,
     neverBeen,
     numbers,
+    social,
     footerLeft: copy.card.footerLeft,
     footerRight: host,
   };

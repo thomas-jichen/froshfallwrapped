@@ -2,7 +2,6 @@
 
 import { useMemo, useSyncExternalStore } from "react";
 import { site } from "@config/survey";
-import { buildCard } from "@/lib/card";
 import { cardShapesDataUri } from "@/lib/card-shapes";
 import type { Answers } from "@/lib/answers";
 import { CardView } from "@/components/card/CardView";
@@ -20,6 +19,10 @@ const SAMPLE: Answers = {
   departments: { tried: ["cs", "math", "pwr"], favorites: ["cs"] },
   lateNights: "6-15",
   sfTrips: "1",
+  friendGroup: "3-4",
+  peopleKnown: "50-100",
+  knownBy: "100-250",
+  situationships: "1",
 };
 
 const noop = () => () => {};
@@ -45,7 +48,8 @@ export function PreviewCard() {
   if (!answers) return <div className="min-h-dvh bg-bg" />;
   return (
     <CardView
-      model={buildCard(answers, "preview")}
+      answers={answers}
+      seed="preview"
       shapesSrc={cardShapesDataUri("preview")}
       shareUrl={`${site.url.replace(/\/$/, "")}/r/preview0`}
       referralCount={3}

@@ -21,8 +21,7 @@ export default async function SurveyPage({
   await requireUser();
   const supabase = await createClient();
   const participant = await getParticipant(supabase);
-  if (!participant) redirect("/welcome");
-  const response = await getResponse(supabase);
+  const response = participant ? await getResponse(supabase) : null;
   const submitted = Boolean(response?.submitted_at);
 
   if (isClosed()) {
@@ -41,6 +40,7 @@ export default async function SurveyPage({
     );
   }
 
+  if (!participant) redirect("/welcome");
   const editing = (await searchParams).edit === "1";
   if (submitted && !editing) redirect("/card");
 

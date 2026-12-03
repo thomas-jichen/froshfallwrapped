@@ -64,7 +64,7 @@ export function GoogleSignIn({
         {process.env.NODE_ENV !== "production" ? (
           // Local `next dev` only: try the real screens without Google. Nothing is saved.
           <Link
-            href="/dev/welcome"
+            href="/dev/survey"
             className="mt-2 flex h-11 items-center justify-center text-caption font-bold text-fg underline underline-offset-4"
           >
             Skip sign-in (dev only)
