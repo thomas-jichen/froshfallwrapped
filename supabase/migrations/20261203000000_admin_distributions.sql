@@ -74,3 +74,6 @@ revoke all on function public.admin_distributions() from public, anon, authentic
 grant execute on function public.admin_distributions() to authenticated;
 
 commit;
+
+-- Make the API see the new function right away.
+notify pgrst, 'reload schema';
