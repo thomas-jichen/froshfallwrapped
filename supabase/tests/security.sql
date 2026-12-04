@@ -122,6 +122,12 @@ do $$ begin
 exception when insufficient_privilege then perform pg_temp.ok(true, 'admin_counts() is admin-only');
 end $$;
 
+do $$ begin
+  perform public.admin_distributions();
+  raise exception 'FAIL: a non-admin could read admin_distributions()';
+exception when insufficient_privilege then perform pg_temp.ok(true, 'admin_distributions() is admin-only');
+end $$;
+
 -- ---------------------------------------------------------------- 5. B's own writes
 select public.save_answers('{"dorm":"branner","diningHalls":{"tried":["arrillaga"],"favorites":["arrillaga"],"other":"Late Night"}}',
                            'test', false);

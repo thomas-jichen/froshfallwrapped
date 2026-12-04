@@ -37,6 +37,7 @@ Editing a label in `options.json` needs no code change. Once the survey is live,
 ### 2. Supabase
 1. **Create the project** in the West US (North California) region on the free plan.
 2. **Run the migration:** SQL Editor → paste `supabase/migrations/20261202000000_init.sql` → Run.
+   Then paste and run `supabase/migrations/20261203000000_admin_distributions.sql`, which powers the answer charts on /admin.
 3. **Add yourself as admin:** `insert into private.admins (email) values ('<you>@stanford.edu');`. Never commit your email.
 4. **Hook:** Authentication → Hooks → **Before User Created** → Postgres → `public.hook_before_user_created`.
 5. **Providers:** Authentication → Sign In / Providers. Turn on **Google** with the client ID and secret from step 3, and turn off Email, Phone and Anonymous.

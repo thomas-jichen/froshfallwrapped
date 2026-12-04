@@ -78,6 +78,16 @@ Usage rules:
 - The landing and link-preview image use the extruded **"500"** in Figtree 900.
 - The card uses an arch from the top edge.
 
+## Charts (/admin only)
+
+`DistributionChart.tsx` is Satori-safe like the card, so `/admin` and the dev slide PNG (`/dev/chart-image`) share it.
+
+- **Form:** horizontal bars for categories, columns for ordered scales (sliders, the 1–10 rating).
+- **Marks:** square bars, 16 thick (columns 24 wide) from a 1px `line` baseline. The longest bar sets the scale and reaches 80%, leaving room for its value.
+- **Color:** `red` = picked. `pink` = starred as favorite, drawn first in the same bar with a 2px gap, and the chart gets a legend. Answers off the list (none, something else, no idea) use `line`.
+- **Labels:** one percentage at each bar's tip, in white. Exact counts are in the hover title. Every chart states how many answered and what the percentage is of.
+- **Privacy:** aggregates of completers only. Labels come from config, so typed text never appears.
+
 ## Motion
 
 - **Entrances only:** a screen fades in and rises 16px (240ms); shapes slide in 24px from their edge (400ms, `cubic-bezier(.2,.8,.2,1)`).
