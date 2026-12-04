@@ -21,6 +21,8 @@ export async function GET() {
     counts: counts.data,
     submitted: d?.submitted ?? null,
     charts: d ? buildCharts(d) : null,
+    /** Why the charts are missing, e.g. PGRST202 until the distributions migration has run. */
+    chartsError: dist.error ? { code: dist.error.code, message: dist.error.message } : null,
   };
   return new Response(JSON.stringify(body, null, 1), {
     headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex" },
